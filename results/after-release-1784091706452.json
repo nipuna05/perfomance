@@ -1,0 +1,570 @@
+{
+  "runLabel": "after-release",
+  "runTimestamp": "1784091706452",
+  "baseUrl": "https://hrm2-uidemo2-it.h2software.nl",
+  "results": [
+    {
+      "role": "Root",
+      "username": "m.wanninayaka@h2compute.com",
+      "gridPrefix": "LIC_Admin_List_Grid_1",
+      "permission": {
+        "hasAdd": true,
+        "hasDelete": true,
+        "items": [
+          "Add",
+          "Delete"
+        ]
+      },
+      "flow": [
+        {
+          "label": "Login",
+          "ms": 10336,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Page Load - License Management",
+          "ms": 2170,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Breadcrumb tab navigation -> Dashboard1.2",
+          "ms": 644,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Breadcrumb tab navigation -> License Management",
+          "ms": 624,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Search (\"a\")",
+          "ms": 415,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Filter (value=\"a\")",
+          "ms": 779,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Sort (click column header)",
+          "ms": 382,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Page size change (25 / page)",
+          "ms": 423,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Add record (\"PerfTest_Root_1784092872053\")",
+          "ms": 3128,
+          "ok": false,
+          "error": "BLOCKED: Add form Name field stayed disabled (known live defect — backend 404 on /api/license-mgt/lic-type lookup for this Add form). Add/Delete/grid-reload-after-delete not measurable until this is fixed.",
+          "extra": null,
+          "name": "PerfTest_Root_1784092872053"
+        }
+      ],
+      "pagewise": [
+        {
+          "label": "Page Load - License Management",
+          "ms": 1405,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Search (\"a\")",
+          "ms": 418,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Filter (value=\"a\")",
+          "ms": 979,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Sort (click column header)",
+          "ms": 341,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Page size change (25 / page)",
+          "ms": 414,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Breadcrumb tab navigation -> Dashboard1.2",
+          "ms": 618,
+          "ok": true,
+          "error": null
+        }
+      ],
+      "notes": [
+        "Grid detected: LIC_Admin_List_Grid_1",
+        "Permissions on landing grid: Add=true, Delete=true, items=[\"Add\",\"Delete\"]",
+        "Add failed — skipped delete/grid-reload measurement for this role."
+      ]
+    },
+    {
+      "role": "Admin",
+      "username": "m.wanninayaka@test.com",
+      "gridPrefix": "LIC_Admin_List_Grid_1",
+      "permission": {
+        "hasAdd": true,
+        "hasDelete": true,
+        "items": [
+          "Add",
+          "Delete"
+        ]
+      },
+      "flow": [
+        {
+          "label": "Login",
+          "ms": 6719,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Page Load - License Management",
+          "ms": 2118,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Breadcrumb tab navigation -> Dashboard1.2",
+          "ms": 639,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Breadcrumb tab navigation -> License Management",
+          "ms": 624,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Search (\"a\")",
+          "ms": 413,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Filter (value=\"a\")",
+          "ms": 791,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Sort (click column header)",
+          "ms": 353,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Page size change (25 / page)",
+          "ms": 416,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Add record (\"PerfTest_Admin_1784092907205\")",
+          "ms": 3128,
+          "ok": false,
+          "error": "BLOCKED: Add form Name field stayed disabled (known live defect — backend 404 on /api/license-mgt/lic-type lookup for this Add form). Add/Delete/grid-reload-after-delete not measurable until this is fixed.",
+          "extra": null,
+          "name": "PerfTest_Admin_1784092907205"
+        }
+      ],
+      "pagewise": [
+        {
+          "label": "Page Load - License Management",
+          "ms": 1905,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Search (\"a\")",
+          "ms": 415,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Filter (value=\"a\")",
+          "ms": 994,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Sort (click column header)",
+          "ms": 353,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Page size change (25 / page)",
+          "ms": 418,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Breadcrumb tab navigation -> Dashboard1.2",
+          "ms": 650,
+          "ok": true,
+          "error": null
+        }
+      ],
+      "notes": [
+        "Grid detected: LIC_Admin_List_Grid_1",
+        "Permissions on landing grid: Add=true, Delete=true, items=[\"Add\",\"Delete\"]",
+        "Grid showed 0 rows/columns after clearing filter — forcing a fresh reload to restore state before continuing.",
+        "Add failed — skipped delete/grid-reload measurement for this role."
+      ]
+    },
+    {
+      "role": "Distributor",
+      "username": "T.Thotamune@intregation.com",
+      "gridPrefix": "LIC_Distributor_List_Grid_1",
+      "permission": {
+        "hasAdd": false,
+        "hasDelete": false,
+        "items": [
+          "No actions available"
+        ]
+      },
+      "flow": [
+        {
+          "label": "Login",
+          "ms": 5835,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Page Load - License Management",
+          "ms": 2188,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Breadcrumb tab navigation -> Dashboard1.2",
+          "ms": 683,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Breadcrumb tab navigation -> License Management",
+          "ms": 665,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Search (\"a\")",
+          "ms": 430,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Filter (value=\"a\")",
+          "ms": 981,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Sort (click column header)",
+          "ms": 340,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Page size change (25 / page)",
+          "ms": 421,
+          "ok": true,
+          "error": null
+        }
+      ],
+      "pagewise": [
+        {
+          "label": "Page Load - License Management",
+          "ms": 1931,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Search (\"a\")",
+          "ms": 412,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Filter (value=\"a\")",
+          "ms": 1025,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Sort (click column header)",
+          "ms": 358,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Page size change (25 / page)",
+          "ms": 423,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Breadcrumb tab navigation -> Dashboard1.2",
+          "ms": 675,
+          "ok": true,
+          "error": null
+        }
+      ],
+      "notes": [
+        "Grid detected: LIC_Distributor_List_Grid_1",
+        "Permissions on landing grid: Add=false, Delete=false, items=[\"No actions available\"]",
+        "Role has no Add/Delete permission on this grid — grid-reload-after-delete NOT measured (by design, not an error)."
+      ]
+    },
+    {
+      "role": "Partner",
+      "username": "nipuna13@gmail.com",
+      "gridPrefix": "LIC_Partner_List_Grid_1",
+      "permission": {
+        "hasAdd": true,
+        "hasDelete": true,
+        "items": [
+          "Add",
+          "Delete"
+        ]
+      },
+      "flow": [
+        {
+          "label": "Login",
+          "ms": 5046,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Page Load - License Management",
+          "ms": 2079,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Breadcrumb tab navigation -> Dashboard1.2",
+          "ms": 638,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Breadcrumb tab navigation -> License Management",
+          "ms": 629,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Search (\"a\")",
+          "ms": 415,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Filter (value=\"a\")",
+          "ms": 792,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Sort (click column header)",
+          "ms": 352,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Page size change (25 / page)",
+          "ms": 420,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Add record (\"PerfTest_Partner_1784092969744\")",
+          "ms": 3125,
+          "ok": false,
+          "error": "BLOCKED: Add form Name field stayed disabled (known live defect — backend 404 on /api/license-mgt/lic-type lookup for this Add form). Add/Delete/grid-reload-after-delete not measurable until this is fixed.",
+          "extra": null,
+          "name": "PerfTest_Partner_1784092969744"
+        }
+      ],
+      "pagewise": [
+        {
+          "label": "Page Load - License Management",
+          "ms": 1920,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Search (\"a\")",
+          "ms": 426,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Filter (value=\"a\")",
+          "ms": 1009,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Sort (click column header)",
+          "ms": 353,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Page size change (25 / page)",
+          "ms": 414,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Breadcrumb tab navigation -> Dashboard1.2",
+          "ms": 646,
+          "ok": true,
+          "error": null
+        }
+      ],
+      "notes": [
+        "Grid detected: LIC_Partner_List_Grid_1",
+        "Permissions on landing grid: Add=true, Delete=true, items=[\"Add\",\"Delete\"]",
+        "Grid showed 0 rows/columns after clearing filter — forcing a fresh reload to restore state before continuing.",
+        "Add failed — skipped delete/grid-reload measurement for this role."
+      ]
+    },
+    {
+      "role": "Client",
+      "username": "t.wickramaarachchi@h2compute.com",
+      "gridPrefix": "LIC_Client_List_Grid_1",
+      "permission": {
+        "hasAdd": true,
+        "hasDelete": true,
+        "items": [
+          "Add",
+          "Delete"
+        ]
+      },
+      "flow": [
+        {
+          "label": "Login",
+          "ms": 5125,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Page Load - License Management",
+          "ms": 1586,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Breadcrumb tab navigation -> Dashboard1.2",
+          "ms": 636,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Breadcrumb tab navigation -> License Management",
+          "ms": 628,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Search (\"a\")",
+          "ms": 417,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Filter (value=\"a\")",
+          "ms": 982,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Sort (click column header)",
+          "ms": 325,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Page size change (25 / page)",
+          "ms": 419,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Add record (\"PerfTest_Client_1784093002386\")",
+          "ms": 3139,
+          "ok": false,
+          "error": "BLOCKED: Add form Name field stayed disabled (known live defect — backend 404 on /api/license-mgt/lic-type lookup for this Add form). Add/Delete/grid-reload-after-delete not measurable until this is fixed.",
+          "extra": null,
+          "name": "PerfTest_Client_1784093002386"
+        }
+      ],
+      "pagewise": [
+        {
+          "label": "Page Load - License Management",
+          "ms": 1410,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Search (\"a\")",
+          "ms": 415,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Filter (value=\"a\")",
+          "ms": 973,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Sort (click column header)",
+          "ms": 357,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Page size change (25 / page)",
+          "ms": 420,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Breadcrumb tab navigation -> Dashboard1.2",
+          "ms": 635,
+          "ok": true,
+          "error": null
+        }
+      ],
+      "notes": [
+        "Grid detected: LIC_Client_List_Grid_1",
+        "Permissions on landing grid: Add=true, Delete=true, items=[\"Add\",\"Delete\"]",
+        "Add failed — skipped delete/grid-reload measurement for this role."
+      ]
+    }
+  ]
+}

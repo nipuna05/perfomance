@@ -1,0 +1,305 @@
+
+########## Admin > User List  (email: T.Thotamune@intregation.com) ##########
+
+########## Distributor > User List  (email: nipuna13@gmail.com) ##########
+
+########## Partner > User List  (email: t.wickramaarachchi@h2compute.com) ##########
+
+########## Client > User List  (email: m.wanninayaka@h2compute.com) ##########
+
+########## BA > BA List  (email: m.wanninayaka@test.com) ##########
+{
+  "level": "Admin",
+  "tab": "User List",
+  "email": "T.Thotamune@intregation.com",
+  "flow": [
+    {
+      "label": "Login",
+      "ms": 5080,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Navigate to Admin > User List",
+      "ms": 6981,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Search (\"a\")",
+      "ms": 422,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Filter (value=\"a\")",
+      "ms": 997,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Sort (click column header)",
+      "ms": 342,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Page size change (25 / page)",
+      "ms": 423,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Add User record (\"T.Thotamune@intregation.com\")",
+      "ms": 4566,
+      "ok": false,
+      "error": "ALREADY_MAPPED",
+      "extra": null,
+      "saveStatus": 409,
+      "alreadyMapped": true
+    }
+  ],
+  "notes": [
+    "Record already present before test: false"
+  ]
+}
+{
+  "level": "Distributor",
+  "tab": "User List",
+  "email": "nipuna13@gmail.com",
+  "flow": [
+    {
+      "label": "Login",
+      "ms": 4953,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Navigate to Distributor > User List",
+      "ms": 11402,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Search (\"a\")",
+      "ms": 423,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Filter (value=\"a\")",
+      "ms": 1002,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Sort (click column header)",
+      "ms": 342,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Page size change (25 / page)",
+      "ms": 420,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Add User record (\"nipuna13@gmail.com\")",
+      "ms": 4604,
+      "ok": false,
+      "error": "ALREADY_MAPPED",
+      "extra": null,
+      "saveStatus": 409,
+      "alreadyMapped": true
+    }
+  ],
+  "notes": [
+    "Record already present before test: false"
+  ]
+}
+{
+  "level": "Partner",
+  "tab": "User List",
+  "email": "t.wickramaarachchi@h2compute.com",
+  "flow": [
+    {
+      "label": "Login",
+      "ms": 5039,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Navigate to Partner > User List",
+      "ms": 15917,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Search (\"a\")",
+      "ms": 421,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Filter (value=\"a\")",
+      "ms": 996,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Sort (click column header)",
+      "ms": 323,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Page size change (25 / page)",
+      "ms": 419,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Add User record (\"t.wickramaarachchi@h2compute.com\")",
+      "ms": 5471,
+      "ok": false,
+      "error": "ALREADY_MAPPED",
+      "extra": null,
+      "saveStatus": 409,
+      "alreadyMapped": true
+    }
+  ],
+  "notes": [
+    "Record already present before test: false"
+  ]
+}
+{
+  "level": "Client",
+  "tab": "User List",
+  "email": "m.wanninayaka@h2compute.com",
+  "flow": [
+    {
+      "label": "Login",
+      "ms": 4973,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Navigate to Client > User List",
+      "ms": 20376,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Search (\"a\")",
+      "ms": 421,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Filter (value=\"a\")",
+      "ms": 995,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Sort (click column header)",
+      "ms": 340,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Page size change (25 / page)",
+      "ms": 425,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Add User record (\"m.wanninayaka@h2compute.com\")",
+      "ms": 4561,
+      "ok": false,
+      "error": "ALREADY_MAPPED",
+      "extra": null,
+      "saveStatus": 409,
+      "alreadyMapped": true
+    }
+  ],
+  "notes": [
+    "Record already present before test: false"
+  ]
+}
+{
+  "level": "BA",
+  "tab": "BA List",
+  "email": "m.wanninayaka@test.com",
+  "flow": [
+    {
+      "label": "Login",
+      "ms": 4425,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Navigate to BA > BA List",
+      "ms": 20392,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Search (\"a\")",
+      "ms": 420,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Filter (value=\"a\")",
+      "ms": 1002,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Sort (click column header)",
+      "ms": 338,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Page size change (25 / page)",
+      "ms": 421,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Add BA record (\"m.wanninayaka@test.com\")",
+      "ms": 27429,
+      "ok": true,
+      "error": null,
+      "saveStatus": 200,
+      "alreadyMapped": false
+    },
+    {
+      "label": "Delete record (\"m.wanninayaka@test.com\") + grid reload",
+      "ms": 26589,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Verify delete behavior — re-Add same email (\"m.wanninayaka@test.com\")",
+      "ms": 53912,
+      "ok": true,
+      "error": null,
+      "extra": {
+        "hardDelete": true,
+        "detail": "Re-Add succeeded cleanly — Delete is a genuine HARD delete."
+      }
+    }
+  ],
+  "notes": [
+    "Record already present before test: false",
+    "Ran Add-then-Delete (record was absent) so the account ends unmapped, same as before the test.",
+    "Delete behavior: Re-Add succeeded cleanly — Delete is a genuine HARD delete."
+  ]
+}
+
+
+Saved to D:\FlexForce\FlexForce_Automation\scripts\performance-report\results\after-release-timematched-userlist-ba-1784100000200.json

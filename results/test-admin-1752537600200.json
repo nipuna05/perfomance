@@ -1,0 +1,23 @@
+{
+  "runLabel": "test-admin",
+  "runTimestamp": "1752537600200",
+  "baseUrl": "https://hrm2-uidemo2-it.h2software.nl",
+  "results": [
+    {
+      "level": "Admin",
+      "tab": "User List",
+      "email": "service@hrmforce.com",
+      "flow": [
+        {
+          "label": "Login",
+          "ms": 4970,
+          "ok": true,
+          "error": null
+        }
+      ],
+      "notes": [
+        "Fatal error: drillToLevelAndTab(...) is not a function"
+      ]
+    }
+  ]
+}

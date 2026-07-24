@@ -1,0 +1,66 @@
+{
+  "runLabel": "test-admin3",
+  "runTimestamp": "1752537600202",
+  "baseUrl": "https://hrm2-uidemo2-it.h2software.nl",
+  "results": [
+    {
+      "level": "Admin",
+      "tab": "User List",
+      "email": "service@hrmforce.com",
+      "flow": [
+        {
+          "label": "Login",
+          "ms": 5285,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Navigate to Admin > User List",
+          "ms": 6873,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Search (\"a\")",
+          "ms": 418,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Filter (value=\"a\")",
+          "ms": 977,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Sort (click column header)",
+          "ms": 339,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Page size change (25 / page)",
+          "ms": 422,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Add User record (\"service@hrmforce.com\")",
+          "ms": 13026,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Delete record (\"service@hrmforce.com\") + grid reload",
+          "ms": 13124,
+          "ok": true,
+          "error": null
+        }
+      ],
+      "notes": [
+        "Record already present before test: false",
+        "Ran Add-then-Delete (record was absent) so the account ends unmapped, same as before the test."
+      ]
+    }
+  ]
+}

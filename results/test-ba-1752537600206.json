@@ -1,0 +1,66 @@
+{
+  "runLabel": "test-ba",
+  "runTimestamp": "1752537600206",
+  "baseUrl": "https://hrm2-uidemo2-it.h2software.nl",
+  "results": [
+    {
+      "level": "BA",
+      "tab": "BA List",
+      "email": "partner.user10@test.com",
+      "flow": [
+        {
+          "label": "Login",
+          "ms": 6093,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Navigate to BA > BA List",
+          "ms": 20300,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Search (\"a\")",
+          "ms": 421,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Filter (value=\"a\")",
+          "ms": 981,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Sort (click column header)",
+          "ms": 339,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Page size change (25 / page)",
+          "ms": 423,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Add BA record (\"partner.user10@test.com\")",
+          "ms": 27361,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Delete record (\"partner.user10@test.com\") + grid reload",
+          "ms": 26545,
+          "ok": true,
+          "error": null
+        }
+      ],
+      "notes": [
+        "Record already present before test: false",
+        "Ran Add-then-Delete (record was absent) so the account ends unmapped, same as before the test."
+      ]
+    }
+  ]
+}

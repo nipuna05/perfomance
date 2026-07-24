@@ -1,0 +1,1373 @@
+[
+  {
+    "title": "License Management — main flow",
+    "subtitle": "Login through core grid actions, every role.",
+    "rows": [
+      {
+        "action": "Login",
+        "cells": {
+          "Root": {
+            "before": null,
+            "after": 1.515,
+            "pct": null,
+            "verdict": null
+          },
+          "Admin": {
+            "before": null,
+            "after": 1.512,
+            "pct": null,
+            "verdict": null
+          },
+          "Distributor": {
+            "before": null,
+            "after": 1.485,
+            "pct": null,
+            "verdict": null
+          },
+          "Partner": {
+            "before": null,
+            "after": 1.471,
+            "pct": null,
+            "verdict": null
+          },
+          "Client": {
+            "before": null,
+            "after": 1.477,
+            "pct": null,
+            "verdict": null
+          }
+        }
+      },
+      {
+        "action": "Sign-in Page Load",
+        "cells": {
+          "Root": {
+            "before": null,
+            "after": 3.265,
+            "pct": null,
+            "verdict": null
+          },
+          "Admin": {
+            "before": null,
+            "after": 3.64,
+            "pct": null,
+            "verdict": null
+          },
+          "Distributor": {
+            "before": null,
+            "after": 3.74,
+            "pct": null,
+            "verdict": null
+          },
+          "Partner": {
+            "before": null,
+            "after": 3.562,
+            "pct": null,
+            "verdict": null
+          },
+          "Client": {
+            "before": null,
+            "after": 3.554,
+            "pct": null,
+            "verdict": null
+          }
+        }
+      },
+      {
+        "action": "Page Load",
+        "cells": {
+          "Root": {
+            "before": 2.138,
+            "after": 2.233,
+            "pct": 4.443405051449963,
+            "verdict": "flat"
+          },
+          "Admin": {
+            "before": 2.119,
+            "after": 1.712,
+            "pct": -19.207173194903266,
+            "verdict": "good"
+          },
+          "Distributor": {
+            "before": 2.182,
+            "after": 2.265,
+            "pct": 3.803849679193409,
+            "verdict": "flat"
+          },
+          "Partner": {
+            "before": 2.117,
+            "after": 1.642,
+            "pct": -22.43741143127067,
+            "verdict": "good"
+          },
+          "Client": {
+            "before": 2.088,
+            "after": 2.199,
+            "pct": 5.316091954022977,
+            "verdict": "flat"
+          }
+        }
+      },
+      {
+        "action": "Breadcrumb Nav",
+        "cells": {
+          "Root": {
+            "before": 0.645,
+            "after": 0.673,
+            "pct": 4.341085271317833,
+            "verdict": "flat"
+          },
+          "Admin": {
+            "before": 0.641,
+            "after": 0.629,
+            "pct": -1.8720748829953213,
+            "verdict": "flat"
+          },
+          "Distributor": {
+            "before": 0.674,
+            "after": 0.637,
+            "pct": -5.489614243323446,
+            "verdict": "flat"
+          },
+          "Partner": {
+            "before": 0.64,
+            "after": 0.646,
+            "pct": 0.9375000000000009,
+            "verdict": "flat"
+          },
+          "Client": {
+            "before": 0.672,
+            "after": 0.639,
+            "pct": -4.91071428571429,
+            "verdict": "flat"
+          }
+        }
+      },
+      {
+        "action": "Search",
+        "cells": {
+          "Root": {
+            "before": 0.415,
+            "after": 0.427,
+            "pct": 2.8915662650602436,
+            "verdict": "flat"
+          },
+          "Admin": {
+            "before": 0.416,
+            "after": 0.444,
+            "pct": 6.730769230769237,
+            "verdict": "flat"
+          },
+          "Distributor": {
+            "before": 0.415,
+            "after": 0.43,
+            "pct": 3.6144578313253044,
+            "verdict": "flat"
+          },
+          "Partner": {
+            "before": 0.417,
+            "after": 0.433,
+            "pct": 3.8369304556354953,
+            "verdict": "flat"
+          },
+          "Client": {
+            "before": 0.425,
+            "after": 0.428,
+            "pct": 0.7058823529411771,
+            "verdict": "flat"
+          }
+        }
+      },
+      {
+        "action": "Filter",
+        "cells": {
+          "Root": {
+            "before": 0.763,
+            "after": 0.825,
+            "pct": 8.125819134993439,
+            "verdict": "flat"
+          },
+          "Admin": {
+            "before": 0.784,
+            "after": 1.038,
+            "pct": 32.39795918367347,
+            "verdict": "serious"
+          },
+          "Distributor": {
+            "before": 0.984,
+            "after": 1.052,
+            "pct": 6.910569105691063,
+            "verdict": "flat"
+          },
+          "Partner": {
+            "before": 0.797,
+            "after": 1.003,
+            "pct": 25.846925972396466,
+            "verdict": "serious"
+          },
+          "Client": {
+            "before": 0.985,
+            "after": 1.047,
+            "pct": 6.294416243654817,
+            "verdict": "flat"
+          }
+        }
+      },
+      {
+        "action": "Sort",
+        "cells": {
+          "Root": {
+            "before": 0.343,
+            "after": 0.386,
+            "pct": 12.53644314868804,
+            "verdict": "serious"
+          },
+          "Admin": {
+            "before": 0.355,
+            "after": 0.351,
+            "pct": -1.1267605633802829,
+            "verdict": "flat"
+          },
+          "Distributor": {
+            "before": 0.344,
+            "after": 0.356,
+            "pct": 3.4883720930232593,
+            "verdict": "flat"
+          },
+          "Partner": {
+            "before": 0.341,
+            "after": 0.342,
+            "pct": 0.2932551319648096,
+            "verdict": "flat"
+          },
+          "Client": {
+            "before": 0.333,
+            "after": 0.357,
+            "pct": 7.207207207207196,
+            "verdict": "flat"
+          }
+        }
+      },
+      {
+        "action": "Page Size",
+        "cells": {
+          "Root": {
+            "before": 0.42,
+            "after": 0.441,
+            "pct": 5.000000000000004,
+            "verdict": "flat"
+          },
+          "Admin": {
+            "before": 0.428,
+            "after": 0.423,
+            "pct": -1.1682242990654215,
+            "verdict": "flat"
+          },
+          "Distributor": {
+            "before": 0.42,
+            "after": 0.435,
+            "pct": 3.5714285714285747,
+            "verdict": "flat"
+          },
+          "Partner": {
+            "before": 0.423,
+            "after": 0.426,
+            "pct": 0.7092198581560291,
+            "verdict": "flat"
+          },
+          "Client": {
+            "before": 0.412,
+            "after": 0.452,
+            "pct": 9.70873786407768,
+            "verdict": "flat"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "title": "BA List module",
+    "subtitle": "Root (full access) and Distributor (view-only) — read actions.",
+    "roles": [
+      "Root",
+      "Distributor"
+    ],
+    "rows": [
+      {
+        "action": "Navigate to BA List",
+        "cells": {
+          "Root": {
+            "before": 20.369,
+            "after": 21.205,
+            "pct": 4.104276105847114,
+            "verdict": "flat"
+          },
+          "Distributor": {
+            "before": 12.007,
+            "after": 16.034,
+            "pct": 33.53876905138669,
+            "verdict": "serious"
+          }
+        }
+      },
+      {
+        "action": "Search",
+        "cells": {
+          "Root": {
+            "before": 0.421,
+            "after": 0.442,
+            "pct": 4.988123515439435,
+            "verdict": "flat"
+          },
+          "Distributor": {
+            "before": 0.437,
+            "after": 0.437,
+            "pct": 0,
+            "verdict": "flat"
+          }
+        }
+      },
+      {
+        "action": "Filter",
+        "cells": {
+          "Root": {
+            "before": 1.015,
+            "after": 1.163,
+            "pct": 14.581280788177352,
+            "verdict": "serious"
+          },
+          "Distributor": {
+            "before": 1.023,
+            "after": 1.068,
+            "pct": 4.3988269794721555,
+            "verdict": "flat"
+          }
+        }
+      },
+      {
+        "action": "Sort",
+        "cells": {
+          "Root": {
+            "before": 0.339,
+            "after": 0.355,
+            "pct": 4.7197640117993975,
+            "verdict": "flat"
+          },
+          "Distributor": {
+            "before": 0.338,
+            "after": 0.356,
+            "pct": 5.325443786982236,
+            "verdict": "flat"
+          }
+        }
+      },
+      {
+        "action": "Page Size",
+        "cells": {
+          "Root": {
+            "before": 0.42,
+            "after": 0.424,
+            "pct": 0.9523809523809533,
+            "verdict": "flat"
+          },
+          "Distributor": {
+            "before": 0.422,
+            "after": 0.423,
+            "pct": 0.23696682464455,
+            "verdict": "flat"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "title": "Add / Delete — by hierarchy level",
+    "subtitle": "Real accounts, every level from Admin down to BA.",
+    "roles": [
+      "Admin",
+      "Distributor",
+      "Partner",
+      "Client",
+      "BA"
+    ],
+    "rows": [
+      {
+        "action": "Navigate",
+        "cells": {
+          "Admin": {
+            "before": 6.873,
+            "after": 7.014,
+            "pct": 2.0515058926233087,
+            "verdict": "flat"
+          },
+          "Distributor": {
+            "before": 11.349,
+            "after": 11.536,
+            "pct": 1.647722266278962,
+            "verdict": "flat"
+          },
+          "Partner": {
+            "before": 15.854,
+            "after": 16.281,
+            "pct": 2.6933266052731146,
+            "verdict": "flat"
+          },
+          "Client": {
+            "before": 20.34,
+            "after": 20.59,
+            "pct": 1.2291052114060963,
+            "verdict": "flat"
+          },
+          "BA": {
+            "before": 20.3,
+            "after": 20.715,
+            "pct": 2.0443349753694537,
+            "verdict": "flat"
+          }
+        }
+      },
+      {
+        "action": "Search",
+        "cells": {
+          "Admin": {
+            "before": 0.418,
+            "after": 0.426,
+            "pct": 1.913875598086126,
+            "verdict": "flat"
+          },
+          "Distributor": {
+            "before": 0.423,
+            "after": 0.425,
+            "pct": 0.472813238770686,
+            "verdict": "flat"
+          },
+          "Partner": {
+            "before": 0.422,
+            "after": 0.438,
+            "pct": 3.7914691943128,
+            "verdict": "flat"
+          },
+          "Client": {
+            "before": 0.42,
+            "after": 0.44,
+            "pct": 4.761904761904766,
+            "verdict": "flat"
+          },
+          "BA": {
+            "before": 0.421,
+            "after": 0.438,
+            "pct": 4.038004750593828,
+            "verdict": "flat"
+          }
+        }
+      },
+      {
+        "action": "Filter",
+        "cells": {
+          "Admin": {
+            "before": 0.977,
+            "after": 1.006,
+            "pct": 2.9682702149437077,
+            "verdict": "flat"
+          },
+          "Distributor": {
+            "before": 0.994,
+            "after": 1.004,
+            "pct": 1.0060362173038238,
+            "verdict": "flat"
+          },
+          "Partner": {
+            "before": 0.998,
+            "after": 1.06,
+            "pct": 6.212424849699405,
+            "verdict": "flat"
+          },
+          "Client": {
+            "before": 0.994,
+            "after": 1.066,
+            "pct": 7.243460764587531,
+            "verdict": "flat"
+          },
+          "BA": {
+            "before": 0.981,
+            "after": 1.05,
+            "pct": 7.033639143730894,
+            "verdict": "flat"
+          }
+        }
+      },
+      {
+        "action": "Sort",
+        "cells": {
+          "Admin": {
+            "before": 0.339,
+            "after": 0.341,
+            "pct": 0.5899705014749268,
+            "verdict": "flat"
+          },
+          "Distributor": {
+            "before": 0.34,
+            "after": 0.326,
+            "pct": -4.1176470588235325,
+            "verdict": "flat"
+          },
+          "Partner": {
+            "before": 0.34,
+            "after": 0.352,
+            "pct": 3.529411764705869,
+            "verdict": "flat"
+          },
+          "Client": {
+            "before": 0.326,
+            "after": 0.339,
+            "pct": 3.9877300613496964,
+            "verdict": "flat"
+          },
+          "BA": {
+            "before": 0.339,
+            "after": 0.355,
+            "pct": 4.7197640117993975,
+            "verdict": "flat"
+          }
+        }
+      },
+      {
+        "action": "Page Size",
+        "cells": {
+          "Admin": {
+            "before": 0.422,
+            "after": 0.422,
+            "pct": 0,
+            "verdict": "flat"
+          },
+          "Distributor": {
+            "before": 0.421,
+            "after": 0.427,
+            "pct": 1.4251781472684097,
+            "verdict": "flat"
+          },
+          "Partner": {
+            "before": 0.422,
+            "after": 0.419,
+            "pct": -0.71090047393365,
+            "verdict": "flat"
+          },
+          "Client": {
+            "before": 0.422,
+            "after": 0.423,
+            "pct": 0.23696682464455,
+            "verdict": "flat"
+          },
+          "BA": {
+            "before": 0.423,
+            "after": 0.417,
+            "pct": -1.4184397163120581,
+            "verdict": "flat"
+          }
+        }
+      },
+      {
+        "action": "Add",
+        "cells": {
+          "Admin": {
+            "before": 13.026,
+            "after": 13.155,
+            "pct": 0.9903270382312266,
+            "verdict": "flat"
+          },
+          "Distributor": {
+            "before": 17.508,
+            "after": 17.714,
+            "pct": 1.1766049805803034,
+            "verdict": "flat"
+          },
+          "Partner": {
+            "before": 22.044,
+            "after": 22.375,
+            "pct": 1.5015423698058405,
+            "verdict": "flat"
+          },
+          "Client": {
+            "before": 26.471,
+            "after": 26.874,
+            "pct": 1.522420762343692,
+            "verdict": "flat"
+          },
+          "BA": {
+            "before": 27.361,
+            "after": 27.75,
+            "pct": 1.421731661854462,
+            "verdict": "flat"
+          }
+        }
+      },
+      {
+        "action": "Delete",
+        "cells": {
+          "Admin": {
+            "before": 13.124,
+            "after": 13.218,
+            "pct": 0.7162450472416901,
+            "verdict": "flat"
+          },
+          "Distributor": {
+            "before": 18.431,
+            "after": 17.646,
+            "pct": -4.2591286419619125,
+            "verdict": "flat"
+          },
+          "Partner": {
+            "before": 22.006,
+            "after": 22.401,
+            "pct": 1.79496500954285,
+            "verdict": "flat"
+          },
+          "Client": {
+            "before": 26.482,
+            "after": 26.889,
+            "pct": 1.5368929839136019,
+            "verdict": "flat"
+          },
+          "BA": {
+            "before": 26.545,
+            "after": 27.761,
+            "pct": 4.580900357882831,
+            "verdict": "flat"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "title": "Full action matrix — landing list",
+    "subtitle": "Every role's own top-level list: nav, sort, filter, search, group-by, page size, pagination.",
+    "rows": [
+      {
+        "action": "Login",
+        "cells": {
+          "Root": {
+            "before": null,
+            "after": 1.446,
+            "pct": null,
+            "verdict": null
+          },
+          "Admin": {
+            "before": null,
+            "after": 1.5,
+            "pct": null,
+            "verdict": null
+          },
+          "Distributor": {
+            "before": null,
+            "after": 1.46,
+            "pct": null,
+            "verdict": null
+          },
+          "Partner": {
+            "before": null,
+            "after": 1.466,
+            "pct": null,
+            "verdict": null
+          },
+          "Client": {
+            "before": null,
+            "after": 2.024,
+            "pct": null,
+            "verdict": null
+          }
+        },
+        "anyData": true
+      },
+      {
+        "action": "Page Load (landing list)",
+        "cells": {
+          "Root": {
+            "before": 2.429,
+            "after": 2.444,
+            "pct": 0.6175380815150319,
+            "verdict": "flat"
+          },
+          "Admin": {
+            "before": 3.478,
+            "after": 2.507,
+            "pct": -27.918343875790686,
+            "verdict": "good"
+          },
+          "Distributor": {
+            "before": 2.942,
+            "after": 2.967,
+            "pct": 0.8497620666213429,
+            "verdict": "flat"
+          },
+          "Partner": {
+            "before": 3.013,
+            "after": 2.406,
+            "pct": -20.14603385330235,
+            "verdict": "good"
+          },
+          "Client": {
+            "before": 2.936,
+            "after": 2.428,
+            "pct": -17.302452316076295,
+            "verdict": "good"
+          }
+        },
+        "anyData": true
+      },
+      {
+        "action": "Breadcrumb tab navigation -> Dashboard1.2 -> License Management",
+        "cells": {
+          "Root": {
+            "before": 2.672,
+            "after": 2.685,
+            "pct": 0.48652694610778074,
+            "verdict": "flat"
+          },
+          "Admin": {
+            "before": 2.667,
+            "after": null,
+            "pct": null,
+            "verdict": null
+          },
+          "Distributor": {
+            "before": 2.752,
+            "after": null,
+            "pct": null,
+            "verdict": null
+          },
+          "Partner": {
+            "before": 2.706,
+            "after": null,
+            "pct": null,
+            "verdict": null
+          },
+          "Client": {
+            "before": 2.774,
+            "after": null,
+            "pct": null,
+            "verdict": null
+          }
+        },
+        "anyData": true
+      },
+      {
+        "action": "Browser back navigation",
+        "cells": {
+          "Root": {
+            "before": 2.851,
+            "after": 2.864,
+            "pct": 0.4559803577692003,
+            "verdict": "flat"
+          },
+          "Admin": {
+            "before": null,
+            "after": null,
+            "pct": null,
+            "verdict": null
+          },
+          "Distributor": {
+            "before": 2.888,
+            "after": null,
+            "pct": null,
+            "verdict": null
+          },
+          "Partner": {
+            "before": 2.857,
+            "after": null,
+            "pct": null,
+            "verdict": null
+          },
+          "Client": {
+            "before": 2.882,
+            "after": null,
+            "pct": null,
+            "verdict": null
+          }
+        },
+        "anyData": true
+      },
+      {
+        "action": "Search",
+        "cells": {
+          "Root": {
+            "before": 0.422,
+            "after": 0.425,
+            "pct": 0.71090047393365,
+            "verdict": "flat"
+          },
+          "Admin": {
+            "before": 0.421,
+            "after": 0.439,
+            "pct": 4.275534441805229,
+            "verdict": "flat"
+          },
+          "Distributor": {
+            "before": 0.42,
+            "after": 0.434,
+            "pct": 3.3333333333333366,
+            "verdict": "flat"
+          },
+          "Partner": {
+            "before": 0.418,
+            "after": 0.427,
+            "pct": 2.1531100478468916,
+            "verdict": "flat"
+          },
+          "Client": {
+            "before": 0.42,
+            "after": 0.425,
+            "pct": 1.1904761904761916,
+            "verdict": "flat"
+          }
+        },
+        "anyData": true
+      },
+      {
+        "action": "Filter (value=\"a\")",
+        "cells": {
+          "Root": {
+            "before": 1.001,
+            "after": 1.015,
+            "pct": 1.3986013986014,
+            "verdict": "flat"
+          },
+          "Admin": {
+            "before": 0.995,
+            "after": 1.069,
+            "pct": 7.437185929648236,
+            "verdict": "flat"
+          },
+          "Distributor": {
+            "before": 0.982,
+            "after": 1.085,
+            "pct": 10.488798370672097,
+            "verdict": "serious"
+          },
+          "Partner": {
+            "before": 0.996,
+            "after": 1.08,
+            "pct": 8.433734939759043,
+            "verdict": "flat"
+          },
+          "Client": {
+            "before": 0.981,
+            "after": 1.07,
+            "pct": 9.072375127421008,
+            "verdict": "flat"
+          }
+        },
+        "anyData": true
+      },
+      {
+        "action": "Sort (click column header)",
+        "cells": {
+          "Root": {
+            "before": 0.34,
+            "after": 0.36,
+            "pct": 5.8823529411764595,
+            "verdict": "flat"
+          },
+          "Admin": {
+            "before": 0.338,
+            "after": 0.345,
+            "pct": 2.0710059171597486,
+            "verdict": "flat"
+          },
+          "Distributor": {
+            "before": 0.339,
+            "after": 0.341,
+            "pct": 0.5899705014749268,
+            "verdict": "flat"
+          },
+          "Partner": {
+            "before": 0.324,
+            "after": 0.373,
+            "pct": 15.123456790123452,
+            "verdict": "serious"
+          },
+          "Client": {
+            "before": 0.336,
+            "after": 0.355,
+            "pct": 5.654761904761893,
+            "verdict": "flat"
+          }
+        },
+        "anyData": true
+      },
+      {
+        "action": "Group By",
+        "cells": {
+          "Root": {
+            "before": 0.532,
+            "after": 0.524,
+            "pct": -1.5037593984962419,
+            "verdict": "flat"
+          },
+          "Admin": {
+            "before": 0.528,
+            "after": 0.524,
+            "pct": -0.7575757575757582,
+            "verdict": "flat"
+          },
+          "Distributor": {
+            "before": 0.531,
+            "after": 0.533,
+            "pct": 0.37664783427495324,
+            "verdict": "flat"
+          },
+          "Partner": {
+            "before": 0.52,
+            "after": 0.535,
+            "pct": 2.8846153846153872,
+            "verdict": "flat"
+          },
+          "Client": {
+            "before": 0.531,
+            "after": 0.53,
+            "pct": -0.18832391713747662,
+            "verdict": "flat"
+          }
+        },
+        "anyData": true
+      },
+      {
+        "action": "Page size change (5 / page)",
+        "cells": {
+          "Root": {
+            "before": 0.424,
+            "after": 0.426,
+            "pct": 0.47169811320754756,
+            "verdict": "flat"
+          },
+          "Admin": {
+            "before": 0.421,
+            "after": 0.427,
+            "pct": 1.4251781472684097,
+            "verdict": "flat"
+          },
+          "Distributor": {
+            "before": 0.419,
+            "after": 0.42,
+            "pct": 0.23866348448687374,
+            "verdict": "flat"
+          },
+          "Partner": {
+            "before": 0.419,
+            "after": 0.422,
+            "pct": 0.7159904534606212,
+            "verdict": "flat"
+          },
+          "Client": {
+            "before": 0.422,
+            "after": 0.418,
+            "pct": -0.9478672985782,
+            "verdict": "flat"
+          }
+        },
+        "anyData": true
+      },
+      {
+        "action": "Pagination (next page)",
+        "cells": {
+          "Root": {
+            "before": 0.529,
+            "after": 0.548,
+            "pct": 3.5916824196597386,
+            "verdict": "flat"
+          },
+          "Admin": {
+            "before": null,
+            "after": null,
+            "pct": null,
+            "verdict": null
+          },
+          "Distributor": {
+            "before": null,
+            "after": null,
+            "pct": null,
+            "verdict": null
+          },
+          "Partner": {
+            "before": null,
+            "after": null,
+            "pct": null,
+            "verdict": null
+          },
+          "Client": {
+            "before": null,
+            "after": null,
+            "pct": null,
+            "verdict": null
+          }
+        },
+        "anyData": true
+      },
+      {
+        "action": "Page Load - Sign In page",
+        "cells": {
+          "Root": {
+            "before": null,
+            "after": 3.121,
+            "pct": null,
+            "verdict": null
+          },
+          "Admin": {
+            "before": null,
+            "after": 3.114,
+            "pct": null,
+            "verdict": null
+          },
+          "Distributor": {
+            "before": null,
+            "after": 3.92,
+            "pct": null,
+            "verdict": null
+          },
+          "Partner": {
+            "before": null,
+            "after": 3.555,
+            "pct": null,
+            "verdict": null
+          },
+          "Client": {
+            "before": null,
+            "after": 3.094,
+            "pct": null,
+            "verdict": null
+          }
+        },
+        "anyData": true
+      }
+    ]
+  },
+  {
+    "title": "Full action matrix — one level down",
+    "subtitle": "Drilled one hierarchy level into each role's own sub-list; Client into its own BA List.",
+    "rows": [
+      {
+        "action": "Search",
+        "cells": {
+          "Root": {
+            "before": 0.42,
+            "after": 0.422,
+            "pct": 0.47619047619047666,
+            "verdict": "flat"
+          },
+          "Admin": {
+            "before": 0.42,
+            "after": 0.424,
+            "pct": 0.9523809523809533,
+            "verdict": "flat"
+          },
+          "Distributor": {
+            "before": 0.425,
+            "after": 0.427,
+            "pct": 0.47058823529411803,
+            "verdict": "flat"
+          },
+          "Partner": {
+            "before": 0.421,
+            "after": 0.425,
+            "pct": 0.9501187648456066,
+            "verdict": "flat"
+          },
+          "Client": {
+            "before": 0.42,
+            "after": 0.436,
+            "pct": 3.8095238095238133,
+            "verdict": "flat"
+          }
+        },
+        "anyData": true
+      },
+      {
+        "action": "Filter (value=\"a\")",
+        "cells": {
+          "Root": {
+            "before": 0.978,
+            "after": 1.05,
+            "pct": 7.361963190184055,
+            "verdict": "flat"
+          },
+          "Admin": {
+            "before": 0.994,
+            "after": 1.055,
+            "pct": 6.136820925553314,
+            "verdict": "flat"
+          },
+          "Distributor": {
+            "before": 0.995,
+            "after": 1.014,
+            "pct": 1.909547738693469,
+            "verdict": "flat"
+          },
+          "Partner": {
+            "before": 0.982,
+            "after": 1.034,
+            "pct": 5.295315682281064,
+            "verdict": "flat"
+          },
+          "Client": {
+            "before": 0.997,
+            "after": 1.032,
+            "pct": 3.510531594784356,
+            "verdict": "flat"
+          }
+        },
+        "anyData": true
+      },
+      {
+        "action": "Sort (click column header)",
+        "cells": {
+          "Root": {
+            "before": 0.345,
+            "after": 0.368,
+            "pct": 6.666666666666673,
+            "verdict": "flat"
+          },
+          "Admin": {
+            "before": 0.338,
+            "after": 0.374,
+            "pct": 10.65088757396449,
+            "verdict": "serious"
+          },
+          "Distributor": {
+            "before": 0.328,
+            "after": 0.329,
+            "pct": 0.3048780487804881,
+            "verdict": "flat"
+          },
+          "Partner": {
+            "before": 0.342,
+            "after": 0.34,
+            "pct": -0.5847953216374274,
+            "verdict": "flat"
+          },
+          "Client": {
+            "before": 0.325,
+            "after": 0.357,
+            "pct": 9.846153846153838,
+            "verdict": "flat"
+          }
+        },
+        "anyData": true
+      },
+      {
+        "action": "Group By",
+        "cells": {
+          "Root": {
+            "before": 0.515,
+            "after": 0.548,
+            "pct": 6.407766990291268,
+            "verdict": "flat"
+          },
+          "Admin": {
+            "before": 0.514,
+            "after": 0.554,
+            "pct": 7.782101167315182,
+            "verdict": "flat"
+          },
+          "Distributor": {
+            "before": 0.531,
+            "after": 0.532,
+            "pct": 0.18832391713747662,
+            "verdict": "flat"
+          },
+          "Partner": {
+            "before": 0.528,
+            "after": 0.536,
+            "pct": 1.5151515151515165,
+            "verdict": "flat"
+          },
+          "Client": {
+            "before": 0.53,
+            "after": 0.548,
+            "pct": 3.3962264150943424,
+            "verdict": "flat"
+          }
+        },
+        "anyData": true
+      },
+      {
+        "action": "Page size change (5 / page)",
+        "cells": {
+          "Root": {
+            "before": 0.422,
+            "after": 0.426,
+            "pct": 0.9478672985782,
+            "verdict": "flat"
+          },
+          "Admin": {
+            "before": 0.424,
+            "after": 0.424,
+            "pct": 0,
+            "verdict": "flat"
+          },
+          "Distributor": {
+            "before": 0.42,
+            "after": 0.422,
+            "pct": 0.47619047619047666,
+            "verdict": "flat"
+          },
+          "Partner": {
+            "before": 0.418,
+            "after": 0.425,
+            "pct": 1.6746411483253603,
+            "verdict": "flat"
+          },
+          "Client": {
+            "before": 0.419,
+            "after": 0.425,
+            "pct": 1.4319809069212424,
+            "verdict": "flat"
+          }
+        },
+        "anyData": true
+      },
+      {
+        "action": "Add record",
+        "cells": {
+          "Root": {
+            "before": null,
+            "after": null,
+            "pct": null,
+            "verdict": null
+          },
+          "Admin": {
+            "before": null,
+            "after": null,
+            "pct": null,
+            "verdict": null
+          },
+          "Distributor": {
+            "before": null,
+            "after": null,
+            "pct": null,
+            "verdict": null
+          },
+          "Partner": {
+            "before": 15.371,
+            "after": null,
+            "pct": null,
+            "verdict": null
+          },
+          "Client": {
+            "before": null,
+            "after": 14.163,
+            "pct": null,
+            "verdict": null
+          }
+        },
+        "anyData": true
+      },
+      {
+        "action": "Edit record",
+        "cells": {
+          "Root": {
+            "before": null,
+            "after": null,
+            "pct": null,
+            "verdict": null
+          },
+          "Admin": {
+            "before": null,
+            "after": null,
+            "pct": null,
+            "verdict": null
+          },
+          "Distributor": {
+            "before": null,
+            "after": null,
+            "pct": null,
+            "verdict": null
+          },
+          "Partner": {
+            "before": 3.989,
+            "after": null,
+            "pct": null,
+            "verdict": null
+          },
+          "Client": {
+            "before": null,
+            "after": 5.106,
+            "pct": null,
+            "verdict": null
+          }
+        },
+        "anyData": true
+      },
+      {
+        "action": "Delete record + grid reload",
+        "cells": {
+          "Root": {
+            "before": null,
+            "after": null,
+            "pct": null,
+            "verdict": null
+          },
+          "Admin": {
+            "before": null,
+            "after": null,
+            "pct": null,
+            "verdict": null
+          },
+          "Distributor": {
+            "before": null,
+            "after": null,
+            "pct": null,
+            "verdict": null
+          },
+          "Partner": {
+            "before": 4.613,
+            "after": null,
+            "pct": null,
+            "verdict": null
+          },
+          "Client": {
+            "before": null,
+            "after": 5.577,
+            "pct": null,
+            "verdict": null
+          }
+        },
+        "anyData": true
+      },
+      {
+        "action": "Pagination (next page)",
+        "cells": {
+          "Root": {
+            "before": null,
+            "after": null,
+            "pct": null,
+            "verdict": null
+          },
+          "Admin": {
+            "before": null,
+            "after": 0.539,
+            "pct": null,
+            "verdict": null
+          },
+          "Distributor": {
+            "before": null,
+            "after": 0.544,
+            "pct": null,
+            "verdict": null
+          },
+          "Partner": {
+            "before": null,
+            "after": null,
+            "pct": null,
+            "verdict": null
+          },
+          "Client": {
+            "before": null,
+            "after": null,
+            "pct": null,
+            "verdict": null
+          }
+        },
+        "anyData": true
+      }
+    ]
+  }
+]

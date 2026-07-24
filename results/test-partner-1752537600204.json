@@ -1,0 +1,66 @@
+{
+  "runLabel": "test-partner",
+  "runTimestamp": "1752537600204",
+  "baseUrl": "https://hrm2-uidemo2-it.h2software.nl",
+  "results": [
+    {
+      "level": "Partner",
+      "tab": "User List",
+      "email": "partner.user1@test.com",
+      "flow": [
+        {
+          "label": "Login",
+          "ms": 5376,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Navigate to Partner > User List",
+          "ms": 15854,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Search (\"a\")",
+          "ms": 422,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Filter (value=\"a\")",
+          "ms": 998,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Sort (click column header)",
+          "ms": 340,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Page size change (25 / page)",
+          "ms": 422,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Add User record (\"partner.user1@test.com\")",
+          "ms": 22044,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Delete record (\"partner.user1@test.com\") + grid reload",
+          "ms": 22006,
+          "ok": true,
+          "error": null
+        }
+      ],
+      "notes": [
+        "Record already present before test: false",
+        "Ran Add-then-Delete (record was absent) so the account ends unmapped, same as before the test."
+      ]
+    }
+  ]
+}

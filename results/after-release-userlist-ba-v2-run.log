@@ -1,0 +1,340 @@
+
+########## Admin > User List  (email: T.Thotamune@intregation.com) ##########
+
+########## Distributor > User List  (email: nipuna13@gmail.com) ##########
+
+########## Partner > User List  (email: t.wickramaarachchi@h2compute.com) ##########
+
+########## Client > User List  (email: m.wanninayaka@h2compute.com) ##########
+
+########## BA > BA List  (email: m.wanninayaka@test.com) ##########
+{
+  "level": "Admin",
+  "tab": "User List",
+  "email": "T.Thotamune@intregation.com",
+  "flow": [
+    {
+      "label": "Login",
+      "ms": 5706,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Navigate to Admin > User List",
+      "ms": 7558,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Search (\"a\")",
+      "ms": 422,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Filter (value=\"a\")",
+      "ms": 998,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Sort (click column header)",
+      "ms": 324,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Page size change (25 / page)",
+      "ms": 421,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Add User record (\"T.Thotamune@intregation.com\")",
+      "ms": 4563,
+      "ok": false,
+      "error": "ALREADY_MAPPED",
+      "extra": null,
+      "saveStatus": 409,
+      "alreadyMapped": true
+    }
+  ],
+  "notes": [
+    "Record already present before test: false"
+  ]
+}
+{
+  "level": "Distributor",
+  "tab": "User List",
+  "email": "nipuna13@gmail.com",
+  "flow": [
+    {
+      "label": "Login",
+      "ms": 5501,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Navigate to Distributor > User List",
+      "ms": 11434,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Search (\"a\")",
+      "ms": 424,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Filter (value=\"a\")",
+      "ms": 993,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Sort (click column header)",
+      "ms": 340,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Page size change (25 / page)",
+      "ms": 424,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Add User record (\"nipuna13@gmail.com\")",
+      "ms": 4575,
+      "ok": false,
+      "error": "ALREADY_MAPPED",
+      "extra": null,
+      "saveStatus": 409,
+      "alreadyMapped": true
+    }
+  ],
+  "notes": [
+    "Record already present before test: false"
+  ]
+}
+{
+  "level": "Partner",
+  "tab": "User List",
+  "email": "t.wickramaarachchi@h2compute.com",
+  "flow": [
+    {
+      "label": "Login",
+      "ms": 5932,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Navigate to Partner > User List",
+      "ms": 15899,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Search (\"a\")",
+      "ms": 423,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Filter (value=\"a\")",
+      "ms": 983,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Sort (click column header)",
+      "ms": 328,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Page size change (25 / page)",
+      "ms": 421,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Add User record (\"t.wickramaarachchi@h2compute.com\")",
+      "ms": 22934,
+      "ok": true,
+      "error": null,
+      "saveStatus": 200,
+      "alreadyMapped": false
+    },
+    {
+      "label": "Delete record (\"t.wickramaarachchi@h2compute.com\") + grid reload",
+      "ms": 22929,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Verify delete behavior — re-Add same email (\"t.wickramaarachchi@h2compute.com\")",
+      "ms": 5471,
+      "ok": true,
+      "error": null,
+      "extra": {
+        "hardDelete": false,
+        "detail": "Re-Add rejected with \"already mapped\" — Delete is a SOFT delete; the mapping row still exists server-side even though the UI grid hides it."
+      }
+    }
+  ],
+  "notes": [
+    "Record already present before test: false",
+    "Ran Add-then-Delete (record was absent) so the account ends unmapped, same as before the test.",
+    "Delete behavior: Re-Add rejected with \"already mapped\" — Delete is a SOFT delete; the mapping row still exists server-side even though the UI grid hides it."
+  ]
+}
+{
+  "level": "Client",
+  "tab": "User List",
+  "email": "m.wanninayaka@h2compute.com",
+  "flow": [
+    {
+      "label": "Login",
+      "ms": 5340,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Navigate to Client > User List",
+      "ms": 20894,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Search (\"a\")",
+      "ms": 426,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Filter (value=\"a\")",
+      "ms": 987,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Sort (click column header)",
+      "ms": 340,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Page size change (25 / page)",
+      "ms": 424,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Add User record (\"m.wanninayaka@h2compute.com\")",
+      "ms": 26562,
+      "ok": true,
+      "error": null,
+      "saveStatus": 200,
+      "alreadyMapped": false
+    },
+    {
+      "label": "Delete record (\"m.wanninayaka@h2compute.com\") + grid reload",
+      "ms": 27471,
+      "ok": false,
+      "error": "Record still present in grid after Delete confirm.",
+      "extra": null
+    },
+    {
+      "label": "Verify delete behavior — re-Add same email (\"m.wanninayaka@h2compute.com\")",
+      "ms": 4570,
+      "ok": true,
+      "error": null,
+      "extra": {
+        "hardDelete": false,
+        "detail": "Re-Add rejected with \"already mapped\" — Delete is a SOFT delete; the mapping row still exists server-side even though the UI grid hides it."
+      }
+    }
+  ],
+  "notes": [
+    "Record already present before test: false",
+    "Ran Add-then-Delete (record was absent) so the account ends unmapped, same as before the test.",
+    "Delete behavior: Re-Add rejected with \"already mapped\" — Delete is a SOFT delete; the mapping row still exists server-side even though the UI grid hides it."
+  ]
+}
+{
+  "level": "BA",
+  "tab": "BA List",
+  "email": "m.wanninayaka@test.com",
+  "flow": [
+    {
+      "label": "Login",
+      "ms": 5597,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Navigate to BA > BA List",
+      "ms": 20445,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Search (\"a\")",
+      "ms": 421,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Filter (value=\"a\")",
+      "ms": 996,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Sort (click column header)",
+      "ms": 340,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Page size change (25 / page)",
+      "ms": 423,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Add BA record (\"m.wanninayaka@test.com\")",
+      "ms": 27871,
+      "ok": true,
+      "error": null,
+      "saveStatus": 200,
+      "alreadyMapped": false
+    },
+    {
+      "label": "Delete record (\"m.wanninayaka@test.com\") + grid reload",
+      "ms": 26569,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Verify delete behavior — re-Add same email (\"m.wanninayaka@test.com\")",
+      "ms": 53944,
+      "ok": true,
+      "error": null,
+      "extra": {
+        "hardDelete": true,
+        "detail": "Re-Add succeeded cleanly — Delete is a genuine HARD delete."
+      }
+    }
+  ],
+  "notes": [
+    "Record already present before test: false",
+    "Ran Add-then-Delete (record was absent) so the account ends unmapped, same as before the test.",
+    "Delete behavior: Re-Add succeeded cleanly — Delete is a genuine HARD delete."
+  ]
+}
+
+
+Saved to D:\FlexForce\FlexForce_Automation\scripts\performance-report\results\after-release-userlist-ba-v2-1784091706452.json

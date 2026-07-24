@@ -1,0 +1,94 @@
+{
+  "runLabel": "after-release-ba-distributor-retry3",
+  "runTimestamp": "1784091706600",
+  "baseUrl": "https://hrm2-uidemo2-it.h2software.nl",
+  "module": "BA List",
+  "results": [
+    {
+      "role": "Distributor",
+      "username": "T.Thotamune@intregation.com",
+      "module": "BA List",
+      "permission": {
+        "hasAdd": false,
+        "hasDelete": false,
+        "items": [
+          "No actions available"
+        ]
+      },
+      "flow": [
+        {
+          "label": "Login",
+          "ms": 5536,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Navigate to BA List (drill-down to a selected client under this role's own org)",
+          "ms": 16413,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Search (\"a\")",
+          "ms": 423,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Filter (value=\"a\")",
+          "ms": 999,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Sort (click column header)",
+          "ms": 324,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Page size change (25 / page)",
+          "ms": 425,
+          "ok": true,
+          "error": null
+        }
+      ],
+      "pagewise": [
+        {
+          "label": "Page Load - BA List (direct URL, cold)",
+          "ms": 2902,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Search (\"a\")",
+          "ms": 423,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Filter (value=\"a\")",
+          "ms": 997,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Sort (click column header)",
+          "ms": 341,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Page size change (25 / page)",
+          "ms": 419,
+          "ok": true,
+          "error": null
+        }
+      ],
+      "notes": [
+        "BA List permissions: Add=false, Delete=false, items=[\"No actions available\"]",
+        "Add/Delete not attempted for this role (read-only coverage only)."
+      ]
+    }
+  ]
+}

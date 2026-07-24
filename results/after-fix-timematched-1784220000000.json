@@ -1,0 +1,505 @@
+{
+  "runLabel": "after-fix-timematched",
+  "runTimestamp": "1784220000000",
+  "baseUrl": "https://hrm2-uidemo2-it.h2software.nl",
+  "results": [
+    {
+      "role": "Root",
+      "username": "m.wanninayaka@h2compute.com",
+      "gridPrefix": "LIC_Admin_List_Grid_1",
+      "permission": {
+        "hasAdd": true,
+        "hasDelete": true,
+        "items": [
+          "Add",
+          "Delete"
+        ]
+      },
+      "flow": [
+        {
+          "label": "Login",
+          "ms": 8730,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Page Load - License Management",
+          "ms": 2244,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Breadcrumb tab navigation -> Dashboard1.2",
+          "ms": 644,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Breadcrumb tab navigation -> License Management",
+          "ms": 640,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Search (\"a\")",
+          "ms": 421,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Filter (value=\"a\")",
+          "ms": 840,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Sort (click column header)",
+          "ms": 495,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Page size change (25 / page)",
+          "ms": 477,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Add record (\"PerfTest_Root_1784193522187\")",
+          "ms": 4103,
+          "ok": false,
+          "error": "BLOCKED: Add form Name field stayed disabled (known live defect — backend 404 on /api/license-mgt/lic-type lookup for this Add form). Add/Delete/grid-reload-after-delete not measurable until this is fixed.",
+          "extra": null,
+          "name": "PerfTest_Root_1784193522187"
+        }
+      ],
+      "pagewise": [
+        {
+          "label": "Page Load - License Management",
+          "ms": 2978,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Search (\"a\")",
+          "ms": 444,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Filter (value=\"a\")",
+          "ms": 1020,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Sort (click column header)",
+          "ms": 360,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Page size change (25 / page)",
+          "ms": 414,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Breadcrumb tab navigation -> Dashboard1.2",
+          "ms": 626,
+          "ok": true,
+          "error": null
+        }
+      ],
+      "notes": [
+        "Grid detected: LIC_Admin_List_Grid_1",
+        "Permissions on landing grid: Add=true, Delete=true, items=[\"Add\",\"Delete\"]",
+        "Add failed — skipped delete/grid-reload measurement for this role."
+      ]
+    },
+    {
+      "role": "Admin",
+      "username": "adminperform@gmail.com",
+      "gridPrefix": "LIC_Admin_List_Grid_1",
+      "permission": {
+        "hasAdd": true,
+        "hasDelete": true,
+        "items": [
+          "Add",
+          "Delete"
+        ]
+      },
+      "flow": [
+        {
+          "label": "Login",
+          "ms": 10982,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Page Load - License Management",
+          "ms": 2381,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Breadcrumb tab navigation -> Dashboard1.2",
+          "ms": 5011,
+          "ok": false,
+          "error": "locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#breadCrumb').getByText('Dashboard1.2', { exact: true }).last()\u001b[22m\n",
+          "extra": null
+        },
+        {
+          "label": "Breadcrumb tab navigation -> License Management",
+          "ms": 634,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Search (\"a\")",
+          "ms": 429,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Filter (value=\"a\")",
+          "ms": 1044,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Sort (click column header)",
+          "ms": 357,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Page size change (25 / page)",
+          "ms": 424,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Add record (\"PerfTest_Admin_1784193575695\")",
+          "ms": 6352,
+          "ok": false,
+          "error": "locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('button:has-text(\\'Save\\')').first()\u001b[22m\n",
+          "extra": null,
+          "name": "PerfTest_Admin_1784193575695"
+        }
+      ],
+      "pagewise": [
+        {
+          "label": "Page Load - License Management",
+          "ms": 3192,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Search (\"a\")",
+          "ms": 434,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Filter (value=\"a\")",
+          "ms": 1046,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Sort (click column header)",
+          "ms": 377,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Page size change (25 / page)",
+          "ms": 434,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Breadcrumb tab navigation -> Dashboard1.2",
+          "ms": 5002,
+          "ok": false,
+          "error": "locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#breadCrumb').getByText('Dashboard1.2', { exact: true }).last()\u001b[22m\n",
+          "extra": null
+        }
+      ],
+      "notes": [
+        "Grid detected: LIC_Admin_List_Grid_1",
+        "Permissions on landing grid: Add=true, Delete=true, items=[\"Add\",\"Delete\"]",
+        "Add failed — skipped delete/grid-reload measurement for this role."
+      ]
+    },
+    {
+      "role": "Distributor",
+      "username": "distributorperform@gmail.com",
+      "gridPrefix": "LIC_Distributor_List_Grid_1",
+      "permission": {
+        "hasAdd": true,
+        "hasDelete": true,
+        "items": [
+          "Add",
+          "Delete"
+        ]
+      },
+      "flow": [
+        {
+          "label": "Login",
+          "ms": 7139,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Page Load - License Management",
+          "ms": 2143,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Breadcrumb tab navigation -> Dashboard1.2",
+          "ms": 5003,
+          "ok": false,
+          "error": "locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#breadCrumb').getByText('Dashboard1.2', { exact: true }).last()\u001b[22m\n",
+          "extra": null
+        },
+        {
+          "label": "Breadcrumb tab navigation -> License Management",
+          "ms": 627,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Search (\"a\")",
+          "ms": 419,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Filter (value=\"a\")",
+          "ms": 1133,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Sort (click column header)",
+          "ms": 341,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Page size change (25 / page)",
+          "ms": 425,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Add record (\"PerfTest_Distributor_1784193630214\")",
+          "ms": 6561,
+          "ok": false,
+          "error": "locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('button:has-text(\\'Save\\')').first()\u001b[22m\n",
+          "extra": null,
+          "name": "PerfTest_Distributor_1784193630214"
+        }
+      ],
+      "pagewise": [
+        {
+          "label": "Page Load - License Management",
+          "ms": 20033,
+          "ok": false,
+          "error": "locator.waitFor: Timeout 20000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('input[id$=\\'-search\\']').first() to be visible\u001b[22m\n",
+          "extra": null
+        },
+        {
+          "label": "Search (\"a\")",
+          "ms": 417,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Filter (value=\"a\")",
+          "ms": 1062,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Sort (click column header)",
+          "ms": 360,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Page size change (25 / page)",
+          "ms": 419,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Breadcrumb tab navigation -> Dashboard1.2",
+          "ms": 5010,
+          "ok": false,
+          "error": "locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#breadCrumb').getByText('Dashboard1.2', { exact: true }).last()\u001b[22m\n",
+          "extra": null
+        }
+      ],
+      "notes": [
+        "Grid detected: LIC_Distributor_List_Grid_1",
+        "Permissions on landing grid: Add=true, Delete=true, items=[\"Add\",\"Delete\"]",
+        "Add failed — skipped delete/grid-reload measurement for this role."
+      ]
+    },
+    {
+      "role": "Partner",
+      "username": "partnerperform@gmail.com",
+      "gridPrefix": null,
+      "permission": {
+        "hasAdd": false,
+        "hasDelete": false,
+        "items": []
+      },
+      "flow": [
+        {
+          "label": "Login",
+          "ms": 26367,
+          "ok": false,
+          "error": "locator.waitFor: Timeout 20000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#header-action-user > div > div > svg') to be visible\u001b[22m\n",
+          "extra": null
+        },
+        {
+          "label": "Page Load - License Management",
+          "ms": 21044,
+          "ok": false,
+          "error": "locator.waitFor: Timeout 20000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('input[id$=\\'-search\\']').first() to be visible\u001b[22m\n\u001b[2m    - waiting for\" https://hrm2-uidemo2-it.h2software.nl/License_Management?mmsId=180&dtsId=452\" navigation to finish...\u001b[22m\n\u001b[2m    - navigated to \"https://hrm2",
+          "extra": null
+        },
+        {
+          "label": "Breadcrumb tab navigation -> Dashboard1.2",
+          "ms": 5010,
+          "ok": false,
+          "error": "locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#breadCrumb').getByText('Dashboard1.2', { exact: true }).last()\u001b[22m\n",
+          "extra": null
+        },
+        {
+          "label": "Breadcrumb tab navigation -> License Management",
+          "ms": 5014,
+          "ok": false,
+          "error": "locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#breadCrumb').getByText('License Management', { exact: true }).last()\u001b[22m\n",
+          "extra": null
+        },
+        {
+          "label": "Search (\"a\")",
+          "ms": 30004,
+          "ok": false,
+          "error": "locator.fill: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.tab-content-active input[id$=\\'-search\\']').first()\u001b[22m\n\u001b[2m    - waiting for\" https://hrm2-uidemo2-it.h2software.nl/License_Management?mmsId=180&dtsId=452\" navigation to finish...\u001b[22m\n\u001b[2m    - navigated to \"https://h",
+          "extra": null
+        }
+      ],
+      "pagewise": [],
+      "notes": [
+        "Grid detected: null",
+        "Permissions on landing grid: Add=false, Delete=false, items=[]",
+        "Fatal error during measurement: locator.fill: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.tab-content-active input[id$=\\'-search\\']').first()\u001b[22m\n\u001b[2m    3 × waiting for\" https://hrm2-uidemo2-it.h2software.nl/License_Management?mmsId=180&dtsId=452\" navigation to finish...\u001b[22m\n\u001b[2m      - navigated to \"https://hrm2-uidemo2-it.h2software.nl/License_Management?mmsId=180&dtsId=452\"\u001b[22m\n\u001b[2m    2 × waiting for\" https://hrm2-uidemo2-it.h2software.nl/License_Management?mmsId=180&dtsId=452\" navigation to finish...\u001b[22m\n\u001b[2m      - navigated to \"https://hrm2-uidemo2-it.h2software.nl/sign-in\"\u001b[22m\n\u001b[2m      - waiting for\" https://hrm2-uidemo2-it.h2software.nl/License_Management?mmsId=180&dtsId=452\" navigation to finish...\u001b[22m\n\u001b[2m      - navigated to \"https://hrm2-uidemo2-it.h2software.nl/License_Management?mmsId=180&dtsId=452\"\u001b[22m\n\u001b[2m    2 × waiting for\" https://hrm2-uidemo2-it.h2software.nl/License_Management?mmsId=180&dtsId=452\" navigation to finish...\u001b[22m\n\u001b[2m      - navigated to \"https://hrm2-uidemo2-it.h2software.nl/License_Management?mmsId=180&dtsId=452\"\u001b[22m\n\u001b[2m    - waiting for\" https://hrm2-uidemo2-it.h2software.nl/License_Management?mmsId=180&dtsId=452\" navigation to finish...\u001b[22m\n\u001b[2m    - navigated to \"https://hrm2-uidemo2-it.h2software.nl/sign-in\"\u001b[22m\n\u001b[2m    7 × waiting for\" https://hrm2-uidemo2-it.h2software.nl/License_Management?mmsId=180&dtsId=452\" navigation to finish...\u001b[22m\n\u001b[2m      - navigated to \"https://hrm2-uidemo2-it.h2software.nl/License_Management?mmsId=180&dtsId=452\"\u001b[22m\n\u001b[2m    2 × waiting for\" https://hrm2-uidemo2-it.h2software.nl/License_Management?mmsId=180&dtsId=452\" navigation to finish...\u001b[22m\n\u001b[2m      - navigated to \"https://hrm2-uidemo2-it.h2software.nl/sign-in\"\u001b[22m\n\u001b[2m      - waiting for\" https://hrm2-uidemo2-it.h2software.nl/License_Management?mmsId=180&dtsId=452\" navigation to finish...\u001b[22m\n\u001b[2m      - navigated to \"https://hrm2-uidemo2-it.h2software.nl/License_Management?mmsId=180&dtsId=452\"\u001b[22m\n\u001b[2m      - waiting for\" https://hrm2-uidemo2-it.h2software.nl/License_Management?mmsId=180&dtsId=452\" navigation to finish...\u001b[22m\n\u001b[2m      - navigated to \"https://hrm2-uidemo2-it.h2software.nl/License_Management?mmsId=180&dtsId=452\"\u001b[22m\n\u001b[2m      - waiting for\" https://hrm2-uidemo2-it.h2software.nl/License_Management?mmsId=180&dtsId=452\" navigation to finish...\u001b[22m\n\u001b[2m      - navigated to \"https://hrm2-uidemo2-it.h2software.nl/License_Management?mmsId=180&dtsId=452\"\u001b[22m\n\u001b[2m    - waiting for\" https://hrm2-uidemo2-it.h2software.nl/License_Management?mmsId=180&dtsId=452\" navigation to finish...\u001b[22m\n\u001b[2m    - navigated to \"https://hrm2-uidemo2-it.h2software.nl/License_Management?mmsId=180&dtsId=452\"\u001b[22m\n\u001b[2m    - waiting for\" https://hrm2-uidemo2-it.h2software.nl/License_Management?mmsId=180&dtsId=452\" navigation to finish...\u001b[22m\n\u001b[2m    - navigated to \"https://hrm2-uidemo2-it.h2software.nl/sign-in\"\u001b[22m\n\u001b[2m    12 × waiting for\" https://hrm2-uidemo2-it.h2software.nl/License_Management?mmsId=180&dtsId=452\" navigation to finish...\u001b[22m\n\u001b[2m       - navigated to \"https://hrm2-uidemo2-it.h2software.nl/License_Management?mmsId=180&dtsId=452\"\u001b[22m\n\u001b[2m    - waiting for\" https://hrm2-uidemo2-it.h2software.nl/License_Management?mmsId=180&dtsId=452\" navigation to finish...\u001b[22m\n\u001b[2m    - navigated to \"https://hrm2-uidemo2-it.h2software.nl/sign-in\"\u001b[22m\n\u001b[2m    3 × waiting for\" https://hrm2-uidemo2-it.h2software.nl/License_Management?mmsId=180&dtsId=452\" navigation to finish...\u001b[22m\n\u001b[2m      - navigated to \"https://hrm2-uidemo2-it.h2software.nl/License_Management?mmsId=180&dtsId=452\"\u001b[22m\n"
+      ]
+    },
+    {
+      "role": "Client",
+      "username": "clientperform@gmail.com",
+      "gridPrefix": "LIC_Client_List_Grid_1",
+      "permission": {
+        "hasAdd": true,
+        "hasDelete": true,
+        "items": [
+          "Add",
+          "Delete"
+        ]
+      },
+      "flow": [
+        {
+          "label": "Login",
+          "ms": 10420,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Page Load - License Management",
+          "ms": 2834,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Breadcrumb tab navigation -> Dashboard1.2",
+          "ms": 5004,
+          "ok": false,
+          "error": "locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#breadCrumb').getByText('Dashboard1.2', { exact: true }).last()\u001b[22m\n",
+          "extra": null
+        },
+        {
+          "label": "Breadcrumb tab navigation -> License Management",
+          "ms": 635,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Search (\"a\")",
+          "ms": 416,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Filter (value=\"a\")",
+          "ms": 1005,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Sort (click column header)",
+          "ms": 324,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Page size change (25 / page)",
+          "ms": 417,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Add record (\"PerfTest_Client_1784193875606\")",
+          "ms": 6327,
+          "ok": false,
+          "error": "locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('button:has-text(\\'Save\\')').first()\u001b[22m\n",
+          "extra": null,
+          "name": "PerfTest_Client_1784193875606"
+        }
+      ],
+      "pagewise": [
+        {
+          "label": "Page Load - License Management",
+          "ms": 2985,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Search (\"a\")",
+          "ms": 430,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Filter (value=\"a\")",
+          "ms": 1031,
+          "ok": true,
+          "error": null
+        }
+      ],
+      "notes": [
+        "Grid detected: LIC_Client_List_Grid_1",
+        "Permissions on landing grid: Add=true, Delete=true, items=[\"Add\",\"Delete\"]",
+        "Add failed — skipped delete/grid-reload measurement for this role.",
+        "Fatal error during measurement: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('input[id$=\\'-search\\']').first() to be visible\u001b[22m\n"
+      ]
+    }
+  ]
+}

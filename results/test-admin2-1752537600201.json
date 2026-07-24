@@ -1,0 +1,68 @@
+{
+  "runLabel": "test-admin2",
+  "runTimestamp": "1752537600201",
+  "baseUrl": "https://hrm2-uidemo2-it.h2software.nl",
+  "results": [
+    {
+      "level": "Admin",
+      "tab": "User List",
+      "email": "service@hrmforce.com",
+      "flow": [
+        {
+          "label": "Login",
+          "ms": 5044,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Navigate to Admin > User List",
+          "ms": 7394,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Search (\"a\")",
+          "ms": 422,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Filter (value=\"a\")",
+          "ms": 989,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Sort (click column header)",
+          "ms": 343,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Page size change (25 / page)",
+          "ms": 420,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Add User record (\"service@hrmforce.com\")",
+          "ms": 20116,
+          "ok": false,
+          "error": "locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('input[id$=\\'-search\\']').first() to be visible\u001b[22m\n",
+          "extra": null
+        },
+        {
+          "label": "Delete record (\"service@hrmforce.com\") + grid reload",
+          "ms": 30008,
+          "ok": false,
+          "error": "locator.fill: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.tab-content-active input[id$=\\'-search\\']').first()\u001b[22m\n",
+          "extra": null
+        }
+      ],
+      "notes": [
+        "Record already present before test: false",
+        "Ran Add-then-Delete (record was absent) so the account ends unmapped, same as before the test."
+      ]
+    }
+  ]
+}

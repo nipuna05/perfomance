@@ -1,0 +1,367 @@
+{
+  "runLabel": "after-fix-timematched-userlist-ba",
+  "runTimestamp": "1784220000200",
+  "baseUrl": "https://hrm2-uidemo2-it.h2software.nl",
+  "results": [
+    {
+      "level": "Admin",
+      "tab": "User List",
+      "email": "assignperform@gmail.com",
+      "flow": [
+        {
+          "label": "Login",
+          "ms": 6706,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Navigate to Admin > User List",
+          "ms": 7014,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Search (\"a\")",
+          "ms": 426,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Filter (value=\"a\")",
+          "ms": 1006,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Sort (click column header)",
+          "ms": 341,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Page size change (25 / page)",
+          "ms": 422,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Add User record (\"assignperform@gmail.com\")",
+          "ms": 13155,
+          "ok": true,
+          "error": null,
+          "saveStatus": 200,
+          "alreadyMapped": false
+        },
+        {
+          "label": "Delete record (\"assignperform@gmail.com\") + grid reload",
+          "ms": 13218,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Verify delete behavior — re-Add same email (\"assignperform@gmail.com\")",
+          "ms": 4614,
+          "ok": true,
+          "error": null,
+          "extra": {
+            "hardDelete": false,
+            "detail": "Re-Add rejected with \"already mapped\" — Delete is a SOFT delete; the mapping row still exists server-side even though the UI grid hides it."
+          }
+        }
+      ],
+      "notes": [
+        "Record already present before test: false",
+        "Ran Add-then-Delete (record was absent) so the account ends unmapped, same as before the test.",
+        "Delete behavior: Re-Add rejected with \"already mapped\" — Delete is a SOFT delete; the mapping row still exists server-side even though the UI grid hides it."
+      ]
+    },
+    {
+      "level": "Distributor",
+      "tab": "User List",
+      "email": "assignperform@gmail.com",
+      "flow": [
+        {
+          "label": "Login",
+          "ms": 7844,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Navigate to Distributor > User List",
+          "ms": 11536,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Search (\"a\")",
+          "ms": 425,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Filter (value=\"a\")",
+          "ms": 1004,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Sort (click column header)",
+          "ms": 326,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Page size change (25 / page)",
+          "ms": 427,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Add User record (\"assignperform@gmail.com\")",
+          "ms": 17714,
+          "ok": true,
+          "error": null,
+          "saveStatus": 200,
+          "alreadyMapped": false
+        },
+        {
+          "label": "Delete record (\"assignperform@gmail.com\") + grid reload",
+          "ms": 17646,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Verify delete behavior — re-Add same email (\"assignperform@gmail.com\")",
+          "ms": 4596,
+          "ok": true,
+          "error": null,
+          "extra": {
+            "hardDelete": false,
+            "detail": "Re-Add rejected with \"already mapped\" — Delete is a SOFT delete; the mapping row still exists server-side even though the UI grid hides it."
+          }
+        }
+      ],
+      "notes": [
+        "Record already present before test: false",
+        "Ran Add-then-Delete (record was absent) so the account ends unmapped, same as before the test.",
+        "Delete behavior: Re-Add rejected with \"already mapped\" — Delete is a SOFT delete; the mapping row still exists server-side even though the UI grid hides it."
+      ]
+    },
+    {
+      "level": "Partner",
+      "tab": "User List",
+      "email": "assignperform@gmail.com",
+      "flow": [
+        {
+          "label": "Login",
+          "ms": 7965,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Navigate to Partner > User List",
+          "ms": 16281,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Search (\"a\")",
+          "ms": 438,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Filter (value=\"a\")",
+          "ms": 1060,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Sort (click column header)",
+          "ms": 352,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Page size change (25 / page)",
+          "ms": 419,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Add User record (\"assignperform@gmail.com\")",
+          "ms": 22375,
+          "ok": true,
+          "error": null,
+          "saveStatus": 200,
+          "alreadyMapped": false
+        },
+        {
+          "label": "Delete record (\"assignperform@gmail.com\") + grid reload",
+          "ms": 22401,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Verify delete behavior — re-Add same email (\"assignperform@gmail.com\")",
+          "ms": 4659,
+          "ok": true,
+          "error": null,
+          "extra": {
+            "hardDelete": false,
+            "detail": "Re-Add rejected with \"already mapped\" — Delete is a SOFT delete; the mapping row still exists server-side even though the UI grid hides it."
+          }
+        }
+      ],
+      "notes": [
+        "Record already present before test: false",
+        "Ran Add-then-Delete (record was absent) so the account ends unmapped, same as before the test.",
+        "Delete behavior: Re-Add rejected with \"already mapped\" — Delete is a SOFT delete; the mapping row still exists server-side even though the UI grid hides it."
+      ]
+    },
+    {
+      "level": "Client",
+      "tab": "User List",
+      "email": "assignperform@gmail.com",
+      "flow": [
+        {
+          "label": "Login",
+          "ms": 8001,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Navigate to Client > User List",
+          "ms": 20590,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Search (\"a\")",
+          "ms": 440,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Filter (value=\"a\")",
+          "ms": 1066,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Sort (click column header)",
+          "ms": 339,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Page size change (25 / page)",
+          "ms": 423,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Add User record (\"assignperform@gmail.com\")",
+          "ms": 26874,
+          "ok": true,
+          "error": null,
+          "saveStatus": 200,
+          "alreadyMapped": false
+        },
+        {
+          "label": "Delete record (\"assignperform@gmail.com\") + grid reload",
+          "ms": 26889,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Verify delete behavior — re-Add same email (\"assignperform@gmail.com\")",
+          "ms": 4775,
+          "ok": true,
+          "error": null,
+          "extra": {
+            "hardDelete": false,
+            "detail": "Re-Add rejected with \"already mapped\" — Delete is a SOFT delete; the mapping row still exists server-side even though the UI grid hides it."
+          }
+        }
+      ],
+      "notes": [
+        "Record already present before test: false",
+        "Ran Add-then-Delete (record was absent) so the account ends unmapped, same as before the test.",
+        "Delete behavior: Re-Add rejected with \"already mapped\" — Delete is a SOFT delete; the mapping row still exists server-side even though the UI grid hides it."
+      ]
+    },
+    {
+      "level": "BA",
+      "tab": "BA List",
+      "email": "assignperform@gmail.com",
+      "flow": [
+        {
+          "label": "Login",
+          "ms": 7827,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Navigate to BA > BA List",
+          "ms": 20715,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Search (\"a\")",
+          "ms": 438,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Filter (value=\"a\")",
+          "ms": 1050,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Sort (click column header)",
+          "ms": 355,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Page size change (25 / page)",
+          "ms": 417,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Add BA record (\"assignperform@gmail.com\")",
+          "ms": 27750,
+          "ok": true,
+          "error": null,
+          "saveStatus": 200,
+          "alreadyMapped": false
+        },
+        {
+          "label": "Delete record (\"assignperform@gmail.com\") + grid reload",
+          "ms": 27761,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Verify delete behavior — re-Add same email (\"assignperform@gmail.com\")",
+          "ms": 55421,
+          "ok": true,
+          "error": null,
+          "extra": {
+            "hardDelete": true,
+            "detail": "Re-Add succeeded cleanly — Delete is a genuine HARD delete."
+          }
+        }
+      ],
+      "notes": [
+        "Record already present before test: false",
+        "Ran Add-then-Delete (record was absent) so the account ends unmapped, same as before the test.",
+        "Delete behavior: Re-Add succeeded cleanly — Delete is a genuine HARD delete."
+      ]
+    }
+  ]
+}

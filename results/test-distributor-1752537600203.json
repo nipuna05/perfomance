@@ -1,0 +1,66 @@
+{
+  "runLabel": "test-distributor",
+  "runTimestamp": "1752537600203",
+  "baseUrl": "https://hrm2-uidemo2-it.h2software.nl",
+  "results": [
+    {
+      "level": "Distributor",
+      "tab": "User List",
+      "email": "distributor.user1@test.com",
+      "flow": [
+        {
+          "label": "Login",
+          "ms": 5102,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Navigate to Distributor > User List",
+          "ms": 11349,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Search (\"a\")",
+          "ms": 423,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Filter (value=\"a\")",
+          "ms": 994,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Sort (click column header)",
+          "ms": 340,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Page size change (25 / page)",
+          "ms": 421,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Add User record (\"distributor.user1@test.com\")",
+          "ms": 17508,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Delete record (\"distributor.user1@test.com\") + grid reload",
+          "ms": 18431,
+          "ok": true,
+          "error": null
+        }
+      ],
+      "notes": [
+        "Record already present before test: false",
+        "Ran Add-then-Delete (record was absent) so the account ends unmapped, same as before the test."
+      ]
+    }
+  ]
+}

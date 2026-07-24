@@ -1,0 +1,62 @@
+{
+  "runLabel": "after-release-admin3",
+  "runTimestamp": "1784091708000",
+  "baseUrl": "https://hrm2-uidemo2-it.h2software.nl",
+  "results": [
+    {
+      "level": "Admin",
+      "tab": "User List",
+      "email": "performancetest1@gmail.com",
+      "flow": [
+        {
+          "label": "Login",
+          "ms": 5684,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Navigate to Admin > User List",
+          "ms": 7471,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Search (\"a\")",
+          "ms": 422,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Filter (value=\"a\")",
+          "ms": 994,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Sort (click column header)",
+          "ms": 324,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Page size change (25 / page)",
+          "ms": 418,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Add User record (\"performancetest1@gmail.com\")",
+          "ms": 13051,
+          "ok": false,
+          "error": "Record not found in grid after Save (server responded 200: {\"data\":[],\"totalCount\":0,\"page\":1,\"pageSize\":5,\"totalPages\":0,\"visibleColumns\":[\"sduserid\",\"userid\",\"useraccount\",\"username\",\"sdid\",\"sdtypeid\",\"sdtyp).",
+          "extra": null,
+          "saveStatus": 200,
+          "alreadyMapped": false
+        }
+      ],
+      "notes": [
+        "Record already present before test: false"
+      ]
+    }
+  ]
+}

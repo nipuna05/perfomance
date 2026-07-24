@@ -1,0 +1,356 @@
+
+########## Admin > User List  (email: testdistributor1@gmail.com) ##########
+
+########## Distributor > User List  (email: testparner1@gmail.com) ##########
+
+########## Partner > User List  (email: dontchangeclientonly@gmail.com) ##########
+
+########## Client > User List  (email: m.wanninayaka@h2compute.com) ##########
+
+########## BA > BA List  (email: testadmin@gmail.com) ##########
+{
+  "level": "Admin",
+  "tab": "User List",
+  "email": "testdistributor1@gmail.com",
+  "flow": [
+    {
+      "label": "Login",
+      "ms": 6100,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Navigate to Admin > User List",
+      "ms": 7457,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Search (\"a\")",
+      "ms": 420,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Filter (value=\"a\")",
+      "ms": 997,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Sort (click column header)",
+      "ms": 341,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Page size change (25 / page)",
+      "ms": 418,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Add User record (\"testdistributor1@gmail.com\")",
+      "ms": 13044,
+      "ok": true,
+      "error": null,
+      "saveStatus": 200,
+      "alreadyMapped": false
+    },
+    {
+      "label": "Delete record (\"testdistributor1@gmail.com\") + grid reload",
+      "ms": 13082,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Verify delete behavior — re-Add same email (\"testdistributor1@gmail.com\")",
+      "ms": 4550,
+      "ok": true,
+      "error": null,
+      "extra": {
+        "hardDelete": false,
+        "detail": "Re-Add rejected with \"already mapped\" — Delete is a SOFT delete; the mapping row still exists server-side even though the UI grid hides it."
+      }
+    }
+  ],
+  "notes": [
+    "Record already present before test: false",
+    "Ran Add-then-Delete (record was absent) so the account ends unmapped, same as before the test.",
+    "Delete behavior: Re-Add rejected with \"already mapped\" — Delete is a SOFT delete; the mapping row still exists server-side even though the UI grid hides it."
+  ]
+}
+{
+  "level": "Distributor",
+  "tab": "User List",
+  "email": "testparner1@gmail.com",
+  "flow": [
+    {
+      "label": "Login",
+      "ms": 5734,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Navigate to Distributor > User List",
+      "ms": 11911,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Search (\"a\")",
+      "ms": 419,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Filter (value=\"a\")",
+      "ms": 975,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Sort (click column header)",
+      "ms": 341,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Page size change (25 / page)",
+      "ms": 421,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Add User record (\"testparner1@gmail.com\")",
+      "ms": 17530,
+      "ok": true,
+      "error": null,
+      "saveStatus": 200,
+      "alreadyMapped": false
+    },
+    {
+      "label": "Delete record (\"testparner1@gmail.com\") + grid reload",
+      "ms": 17533,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Verify delete behavior — re-Add same email (\"testparner1@gmail.com\")",
+      "ms": 4565,
+      "ok": true,
+      "error": null,
+      "extra": {
+        "hardDelete": false,
+        "detail": "Re-Add rejected with \"already mapped\" — Delete is a SOFT delete; the mapping row still exists server-side even though the UI grid hides it."
+      }
+    }
+  ],
+  "notes": [
+    "Record already present before test: false",
+    "Ran Add-then-Delete (record was absent) so the account ends unmapped, same as before the test.",
+    "Delete behavior: Re-Add rejected with \"already mapped\" — Delete is a SOFT delete; the mapping row still exists server-side even though the UI grid hides it."
+  ]
+}
+{
+  "level": "Partner",
+  "tab": "User List",
+  "email": "dontchangeclientonly@gmail.com",
+  "flow": [
+    {
+      "label": "Login",
+      "ms": 4989,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Navigate to Partner > User List",
+      "ms": 15860,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Search (\"a\")",
+      "ms": 421,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Filter (value=\"a\")",
+      "ms": 997,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Sort (click column header)",
+      "ms": 351,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Page size change (25 / page)",
+      "ms": 424,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Add User record (\"dontchangeclientonly@gmail.com\")",
+      "ms": 22007,
+      "ok": true,
+      "error": null,
+      "saveStatus": 200,
+      "alreadyMapped": false
+    },
+    {
+      "label": "Delete record (\"dontchangeclientonly@gmail.com\") + grid reload",
+      "ms": 22936,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Verify delete behavior — re-Add same email (\"dontchangeclientonly@gmail.com\")",
+      "ms": 4613,
+      "ok": true,
+      "error": null,
+      "extra": {
+        "hardDelete": false,
+        "detail": "Re-Add rejected with \"already mapped\" — Delete is a SOFT delete; the mapping row still exists server-side even though the UI grid hides it."
+      }
+    }
+  ],
+  "notes": [
+    "Record already present before test: false",
+    "Ran Add-then-Delete (record was absent) so the account ends unmapped, same as before the test.",
+    "Delete behavior: Re-Add rejected with \"already mapped\" — Delete is a SOFT delete; the mapping row still exists server-side even though the UI grid hides it."
+  ]
+}
+{
+  "level": "Client",
+  "tab": "User List",
+  "email": "m.wanninayaka@h2compute.com",
+  "flow": [
+    {
+      "label": "Login",
+      "ms": 5670,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Navigate to Client > User List",
+      "ms": 20379,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Search (\"a\")",
+      "ms": 423,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Filter (value=\"a\")",
+      "ms": 1017,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Sort (click column header)",
+      "ms": 326,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Page size change (25 / page)",
+      "ms": 423,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Add User record (\"m.wanninayaka@h2compute.com\")",
+      "ms": 4592,
+      "ok": false,
+      "error": "ALREADY_MAPPED",
+      "extra": null,
+      "saveStatus": 409,
+      "alreadyMapped": true
+    }
+  ],
+  "notes": [
+    "Record already present before test: false"
+  ]
+}
+{
+  "level": "BA",
+  "tab": "BA List",
+  "email": "testadmin@gmail.com",
+  "flow": [
+    {
+      "label": "Login",
+      "ms": 5355,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Navigate to BA > BA List",
+      "ms": 20377,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Search (\"a\")",
+      "ms": 437,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Filter (value=\"a\")",
+      "ms": 993,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Sort (click column header)",
+      "ms": 328,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Page size change (25 / page)",
+      "ms": 422,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Add BA record (\"testadmin@gmail.com\")",
+      "ms": 27355,
+      "ok": true,
+      "error": null,
+      "saveStatus": 200,
+      "alreadyMapped": false
+    },
+    {
+      "label": "Delete record (\"testadmin@gmail.com\") + grid reload",
+      "ms": 26538,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Verify delete behavior — re-Add same email (\"testadmin@gmail.com\")",
+      "ms": 53892,
+      "ok": true,
+      "error": null,
+      "extra": {
+        "hardDelete": true,
+        "detail": "Re-Add succeeded cleanly — Delete is a genuine HARD delete."
+      }
+    }
+  ],
+  "notes": [
+    "Record already present before test: false",
+    "Ran Add-then-Delete (record was absent) so the account ends unmapped, same as before the test.",
+    "Delete behavior: Re-Add succeeded cleanly — Delete is a genuine HARD delete."
+  ]
+}
+
+
+Saved to D:\FlexForce\FlexForce_Automation\scripts\performance-report\results\after-release-timematched-userlist-ba-v2-1784100000250.json

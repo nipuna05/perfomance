@@ -1,0 +1,140 @@
+{
+  "runLabel": "test-fullmatrix-client",
+  "runTimestamp": "1752537700014",
+  "baseUrl": "https://hrm2-uidemo2-it.h2software.nl",
+  "results": [
+    {
+      "role": "Client",
+      "landingFlow": [
+        {
+          "label": "Login",
+          "ms": 6349,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Page Load (landing list)",
+          "ms": 2936,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Breadcrumb tab navigation -> Dashboard1.2 -> License Management",
+          "ms": 2774,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Browser back navigation",
+          "ms": 2882,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Search (\"a\")",
+          "ms": 420,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Filter (value=\"a\")",
+          "ms": 981,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Sort (click column header)",
+          "ms": 336,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Group By",
+          "ms": 531,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Page size change (5 / page)",
+          "ms": 422,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Pagination (next page)",
+          "ms": 3,
+          "ok": true,
+          "skipped": true,
+          "error": "No pagination control on this grid.",
+          "extra": null
+        }
+      ],
+      "drilldownFlow": [
+        {
+          "label": "Navigate to own BA List",
+          "ms": 0,
+          "ok": true
+        },
+        {
+          "label": "Search (\"a\")",
+          "ms": 420,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Filter (value=\"a\")",
+          "ms": 997,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Sort (click column header)",
+          "ms": 325,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Group By",
+          "ms": 530,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Page size change (5 / page)",
+          "ms": 419,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Pagination (next page)",
+          "ms": 2,
+          "ok": true,
+          "skipped": true,
+          "error": "No pagination control on this grid.",
+          "extra": null
+        }
+      ],
+      "notes": [
+        "Landing grid: LIC_Client_List_Grid_1-search",
+        "Landing-list permission: Add=false, Delete=false, items=[\"No actions available\"]",
+        "No Add/Delete permission on the landing list for this role — expected (permission-based).",
+        "Own BA List permission: Add=false, Delete=false",
+        "Client did NOT have Add permission on its own BA List — differs from the stated rule; worth a follow-up with the dev team."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "runLabel": "after-release-ba-distributor-retry",
+  "runTimestamp": "1784091706500",
+  "baseUrl": "https://hrm2-uidemo2-it.h2software.nl",
+  "module": "BA List",
+  "results": [
+    {
+      "role": "Distributor",
+      "username": "T.Thotamune@intregation.com",
+      "module": "BA List",
+      "permission": {
+        "hasAdd": false,
+        "hasDelete": false,
+        "items": [
+          "No actions available"
+        ]
+      },
+      "flow": [
+        {
+          "label": "Login",
+          "ms": 6079,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Navigate to BA List (drill-down: Admin > Distributor > Partner > Client > BA)",
+          "ms": 16585,
+          "ok": false,
+          "error": "locator.waitFor: Timeout 10000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('input[id$=\\'-search\\']').first() to be visible\u001b[22m\n"
+        },
+        {
+          "label": "Search (\"a\")",
+          "ms": 30004,
+          "ok": false,
+          "error": "locator.fill: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.tab-content-active input[id$=\\'-search\\']').first()\u001b[22m\n"
+        }
+      ],
+      "pagewise": [],
+      "notes": [
+        "BA List permissions: Add=false, Delete=false, items=[\"No actions available\"]",
+        "Fatal error during measurement: locator.fill: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.tab-content-active input[id$=\\'-search\\']').first()\u001b[22m\n"
+      ]
+    }
+  ]
+}

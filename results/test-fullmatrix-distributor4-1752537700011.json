@@ -1,0 +1,90 @@
+{
+  "runLabel": "test-fullmatrix-distributor4",
+  "runTimestamp": "1752537700011",
+  "baseUrl": "https://hrm2-uidemo2-it.h2software.nl",
+  "results": [
+    {
+      "role": "Distributor",
+      "landingFlow": [
+        {
+          "label": "Login",
+          "ms": 5708,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Page Load (landing list)",
+          "ms": 2969,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Breadcrumb tab navigation -> Dashboard1.2 -> License Management",
+          "ms": 2770,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Browser back navigation",
+          "ms": 2885,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Search (\"a\")",
+          "ms": 423,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Filter (value=\"a\")",
+          "ms": 980,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Sort (click column header)",
+          "ms": 339,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Group By",
+          "ms": 527,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Page size change (5 / page)",
+          "ms": 420,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Pagination (next page)",
+          "ms": 3,
+          "ok": true,
+          "skipped": true,
+          "error": "No pagination control on this grid.",
+          "extra": null
+        }
+      ],
+      "drilldownFlow": [],
+      "notes": [
+        "Landing grid: LIC_Distributor_List_Grid_1-search",
+        "Landing-list permission: Add=false, Delete=false, items=[\"No actions available\"]",
+        "No Add/Delete permission on the landing list for this role — expected (permission-based).",
+        "Fatal error: locator.click: Timeout 8000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#breadCrumb').getByText('Partner List', { exact: true }).first()\u001b[22m\n"
+      ]
+    }
+  ]
+}

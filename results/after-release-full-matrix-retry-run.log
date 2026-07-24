@@ -1,0 +1,282 @@
+
+########## FULL MATRIX: Distributor ##########
+FATAL for Distributor locator.click: Timeout 8000ms exceeded.
+Call log:
+[2m  - waiting for locator('#breadCrumb').getByText('Partner List', { exact: true }).first()[22m
+
+
+########## FULL MATRIX: Partner ##########
+FATAL for Partner locator.click: Timeout 8000ms exceeded.
+Call log:
+[2m  - waiting for locator('#breadCrumb').getByText('Client List', { exact: true }).first()[22m
+
+
+########## FULL MATRIX: Client ##########
+FATAL for Client locator.click: Timeout 8000ms exceeded.
+Call log:
+[2m  - waiting for locator('#breadCrumb').getByText('BA List', { exact: true }).first()[22m
+
+{
+  "role": "Distributor",
+  "landingFlow": [
+    {
+      "label": "Login",
+      "ms": 5868,
+      "ok": true,
+      "skipped": false,
+      "error": null
+    },
+    {
+      "label": "Page Load (landing list)",
+      "ms": 2900,
+      "ok": true,
+      "skipped": false,
+      "error": null
+    },
+    {
+      "label": "Breadcrumb tab navigation -> Dashboard1.2 -> License Management",
+      "ms": 2763,
+      "ok": true,
+      "skipped": false,
+      "error": null
+    },
+    {
+      "label": "Browser back navigation",
+      "ms": 2915,
+      "ok": true,
+      "skipped": false,
+      "error": null
+    },
+    {
+      "label": "Search (\"a\")",
+      "ms": 419,
+      "ok": true,
+      "skipped": false,
+      "error": null
+    },
+    {
+      "label": "Filter (value=\"a\")",
+      "ms": 982,
+      "ok": true,
+      "skipped": false,
+      "error": null
+    },
+    {
+      "label": "Sort (click column header)",
+      "ms": 343,
+      "ok": true,
+      "skipped": false,
+      "error": null
+    },
+    {
+      "label": "Group By",
+      "ms": 529,
+      "ok": true,
+      "skipped": false,
+      "error": null
+    },
+    {
+      "label": "Page size change (5 / page)",
+      "ms": 421,
+      "ok": true,
+      "skipped": false,
+      "error": null
+    },
+    {
+      "label": "Pagination (next page)",
+      "ms": 3,
+      "ok": true,
+      "skipped": true,
+      "error": "No pagination control on this grid.",
+      "extra": null
+    }
+  ],
+  "drilldownFlow": [],
+  "notes": [
+    "Landing grid: LIC_Admin_List_Grid_1-search",
+    "Landing-list permission: Add=false, Delete=false, items=[\"No actions available\"]",
+    "No Add/Delete permission on the landing list for this role — expected (permission-based).",
+    "Fatal error: locator.click: Timeout 8000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#breadCrumb').getByText('Partner List', { exact: true }).first()\u001b[22m\n"
+  ]
+}
+{
+  "role": "Partner",
+  "landingFlow": [
+    {
+      "label": "Login",
+      "ms": 4748,
+      "ok": true,
+      "skipped": false,
+      "error": null
+    },
+    {
+      "label": "Page Load (landing list)",
+      "ms": 2910,
+      "ok": true,
+      "skipped": false,
+      "error": null
+    },
+    {
+      "label": "Breadcrumb tab navigation -> Dashboard1.2 -> License Management",
+      "ms": 2693,
+      "ok": true,
+      "skipped": false,
+      "error": null
+    },
+    {
+      "label": "Browser back navigation",
+      "ms": 2858,
+      "ok": true,
+      "skipped": false,
+      "error": null
+    },
+    {
+      "label": "Search (\"a\")",
+      "ms": 419,
+      "ok": true,
+      "skipped": false,
+      "error": null
+    },
+    {
+      "label": "Filter (value=\"a\")",
+      "ms": 1001,
+      "ok": true,
+      "skipped": false,
+      "error": null
+    },
+    {
+      "label": "Sort (click column header)",
+      "ms": 340,
+      "ok": true,
+      "skipped": false,
+      "error": null
+    },
+    {
+      "label": "Group By",
+      "ms": 516,
+      "ok": true,
+      "skipped": false,
+      "error": null
+    },
+    {
+      "label": "Page size change (5 / page)",
+      "ms": 421,
+      "ok": true,
+      "skipped": false,
+      "error": null
+    },
+    {
+      "label": "Pagination (next page)",
+      "ms": 3,
+      "ok": true,
+      "skipped": true,
+      "error": "No pagination control on this grid.",
+      "extra": null
+    },
+    {
+      "label": "Add/Edit/Delete on landing list",
+      "ms": 0,
+      "ok": false,
+      "skipped": true,
+      "error": "Skipped — this form is affected by the known lic-type 404 defect (see Key Findings); Add/Edit/Delete for this role is verified instead via its own User List / drill-down below."
+    }
+  ],
+  "drilldownFlow": [],
+  "notes": [
+    "Landing grid: LIC_Distributor_List_Grid_1-search",
+    "Landing-list permission: Add=true, Delete=true, items=[\"Add\",\"Delete\"]",
+    "Fatal error: locator.click: Timeout 8000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#breadCrumb').getByText('Client List', { exact: true }).first()\u001b[22m\n"
+  ]
+}
+{
+  "role": "Client",
+  "landingFlow": [
+    {
+      "label": "Login",
+      "ms": 5888,
+      "ok": true,
+      "skipped": false,
+      "error": null
+    },
+    {
+      "label": "Page Load (landing list)",
+      "ms": 2380,
+      "ok": true,
+      "skipped": false,
+      "error": null
+    },
+    {
+      "label": "Breadcrumb tab navigation -> Dashboard1.2 -> License Management",
+      "ms": 2684,
+      "ok": true,
+      "skipped": false,
+      "error": null
+    },
+    {
+      "label": "Browser back navigation",
+      "ms": 2856,
+      "ok": true,
+      "skipped": false,
+      "error": null
+    },
+    {
+      "label": "Search (\"a\")",
+      "ms": 420,
+      "ok": true,
+      "skipped": false,
+      "error": null
+    },
+    {
+      "label": "Filter (value=\"a\")",
+      "ms": 998,
+      "ok": true,
+      "skipped": false,
+      "error": null
+    },
+    {
+      "label": "Sort (click column header)",
+      "ms": 404,
+      "ok": true,
+      "skipped": false,
+      "error": null
+    },
+    {
+      "label": "Group By",
+      "ms": 517,
+      "ok": true,
+      "skipped": false,
+      "error": null
+    },
+    {
+      "label": "Page size change (5 / page)",
+      "ms": 418,
+      "ok": true,
+      "skipped": false,
+      "error": null
+    },
+    {
+      "label": "Pagination (next page)",
+      "ms": 3,
+      "ok": true,
+      "skipped": true,
+      "error": "No pagination control on this grid.",
+      "extra": null
+    },
+    {
+      "label": "Add/Edit/Delete on landing list",
+      "ms": 0,
+      "ok": false,
+      "skipped": true,
+      "error": "Skipped — this form is affected by the known lic-type 404 defect (see Key Findings); Add/Edit/Delete for this role is verified instead via its own User List / drill-down below."
+    }
+  ],
+  "drilldownFlow": [],
+  "notes": [
+    "Landing grid: LIC_Partner_List_Grid_1-search",
+    "Landing-list permission: Add=true, Delete=true, items=[\"Add\",\"Delete\"]",
+    "Fatal error: locator.click: Timeout 8000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#breadCrumb').getByText('BA List', { exact: true }).first()\u001b[22m\n"
+  ]
+}
+
+
+Saved to D:\FlexForce\FlexForce_Automation\scripts\performance-report\results\after-release-full-matrix-retry-1784091706500.json

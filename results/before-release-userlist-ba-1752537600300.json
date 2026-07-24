@@ -1,0 +1,310 @@
+{
+  "runLabel": "before-release-userlist-ba",
+  "runTimestamp": "1752537600300",
+  "baseUrl": "https://hrm2-uidemo2-it.h2software.nl",
+  "results": [
+    {
+      "level": "Admin",
+      "tab": "User List",
+      "email": "service@hrmforce.com",
+      "flow": [
+        {
+          "label": "Login",
+          "ms": 6365,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Navigate to Admin > User List",
+          "ms": 7415,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Search (\"a\")",
+          "ms": 420,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Filter (value=\"a\")",
+          "ms": 983,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Sort (click column header)",
+          "ms": 338,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Page size change (25 / page)",
+          "ms": 422,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Add User record (\"service@hrmforce.com\")",
+          "ms": 13041,
+          "ok": false,
+          "error": "Record not found in grid after Save (Save may have been rejected server-side).",
+          "extra": null
+        },
+        {
+          "label": "Delete record (\"service@hrmforce.com\") + grid reload",
+          "ms": 8837,
+          "ok": false,
+          "error": "locator.waitFor: Timeout 8000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.tab-content-active tbody tr').filter({ hasText: 'service@hrmforce.com' }).first() to be visible\u001b[22m\n",
+          "extra": null
+        }
+      ],
+      "notes": [
+        "Record already present before test: false",
+        "Ran Add-then-Delete (record was absent) so the account ends unmapped, same as before the test."
+      ]
+    },
+    {
+      "level": "Distributor",
+      "tab": "User List",
+      "email": "distributor.user1@test.com",
+      "flow": [
+        {
+          "label": "Login",
+          "ms": 5446,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Navigate to Distributor > User List",
+          "ms": 11889,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Search (\"a\")",
+          "ms": 423,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Filter (value=\"a\")",
+          "ms": 978,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Sort (click column header)",
+          "ms": 324,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Page size change (25 / page)",
+          "ms": 422,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Add User record (\"distributor.user1@test.com\")",
+          "ms": 17451,
+          "ok": false,
+          "error": "Record not found in grid after Save (Save may have been rejected server-side).",
+          "extra": null
+        },
+        {
+          "label": "Delete record (\"distributor.user1@test.com\") + grid reload",
+          "ms": 8832,
+          "ok": false,
+          "error": "locator.waitFor: Timeout 8000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.tab-content-active tbody tr').filter({ hasText: 'distributor.user1@test.com' }).first() to be visible\u001b[22m\n",
+          "extra": null
+        }
+      ],
+      "notes": [
+        "Record already present before test: false",
+        "Ran Add-then-Delete (record was absent) so the account ends unmapped, same as before the test."
+      ]
+    },
+    {
+      "level": "Partner",
+      "tab": "User List",
+      "email": "partner.user1@test.com",
+      "flow": [
+        {
+          "label": "Login",
+          "ms": 6430,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Navigate to Partner > User List",
+          "ms": 16414,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Search (\"a\")",
+          "ms": 421,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Filter (value=\"a\")",
+          "ms": 985,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Sort (click column header)",
+          "ms": 340,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Page size change (25 / page)",
+          "ms": 423,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Add User record (\"partner.user1@test.com\")",
+          "ms": 21978,
+          "ok": false,
+          "error": "Record not found in grid after Save (Save may have been rejected server-side).",
+          "extra": null
+        },
+        {
+          "label": "Delete record (\"partner.user1@test.com\") + grid reload",
+          "ms": 8826,
+          "ok": false,
+          "error": "locator.waitFor: Timeout 8000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.tab-content-active tbody tr').filter({ hasText: 'partner.user1@test.com' }).first() to be visible\u001b[22m\n",
+          "extra": null
+        }
+      ],
+      "notes": [
+        "Record already present before test: false",
+        "Ran Add-then-Delete (record was absent) so the account ends unmapped, same as before the test."
+      ]
+    },
+    {
+      "level": "Client",
+      "tab": "User List",
+      "email": "client.user1@test.com",
+      "flow": [
+        {
+          "label": "Login",
+          "ms": 6241,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Navigate to Client > User List",
+          "ms": 20871,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Search (\"a\")",
+          "ms": 424,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Filter (value=\"a\")",
+          "ms": 998,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Sort (click column header)",
+          "ms": 339,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Page size change (25 / page)",
+          "ms": 420,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Add User record (\"client.user1@test.com\")",
+          "ms": 26460,
+          "ok": false,
+          "error": "Record not found in grid after Save (Save may have been rejected server-side).",
+          "extra": null
+        },
+        {
+          "label": "Delete record (\"client.user1@test.com\") + grid reload",
+          "ms": 8832,
+          "ok": false,
+          "error": "locator.waitFor: Timeout 8000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.tab-content-active tbody tr').filter({ hasText: 'client.user1@test.com' }).first() to be visible\u001b[22m\n",
+          "extra": null
+        }
+      ],
+      "notes": [
+        "Record already present before test: false",
+        "Ran Add-then-Delete (record was absent) so the account ends unmapped, same as before the test."
+      ]
+    },
+    {
+      "level": "BA",
+      "tab": "BA List",
+      "email": "partner.user10@test.com",
+      "flow": [
+        {
+          "label": "Login",
+          "ms": 6048,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Navigate to BA > BA List",
+          "ms": 20868,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Search (\"a\")",
+          "ms": 423,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Filter (value=\"a\")",
+          "ms": 979,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Sort (click column header)",
+          "ms": 341,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Page size change (25 / page)",
+          "ms": 422,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Add BA record (\"partner.user10@test.com\")",
+          "ms": 27298,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Delete record (\"partner.user10@test.com\") + grid reload",
+          "ms": 26528,
+          "ok": true,
+          "error": null
+        }
+      ],
+      "notes": [
+        "Record already present before test: false",
+        "Ran Add-then-Delete (record was absent) so the account ends unmapped, same as before the test."
+      ]
+    }
+  ]
+}

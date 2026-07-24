@@ -1,0 +1,335 @@
+
+########## Admin > User List  (email: assignperform@gmail.com) ##########
+
+########## Distributor > User List  (email: assignperform@gmail.com) ##########
+
+########## Partner > User List  (email: assignperform@gmail.com) ##########
+
+########## Client > User List  (email: assignperform@gmail.com) ##########
+
+########## BA > BA List  (email: assignperform@gmail.com) ##########
+{
+  "level": "Admin",
+  "tab": "User List",
+  "email": "assignperform@gmail.com",
+  "flow": [
+    {
+      "label": "Page Load - Sign In page",
+      "ms": 3170,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Login",
+      "ms": 1527,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Navigate to Admin > User List",
+      "ms": 7023,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Search (\"a\")",
+      "ms": 434,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Filter (value=\"a\")",
+      "ms": 1051,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Sort (click column header)",
+      "ms": 352,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Page size change (25 / page)",
+      "ms": 423,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Add User record (\"assignperform@gmail.com\")",
+      "ms": 4673,
+      "ok": false,
+      "error": "ALREADY_MAPPED",
+      "extra": null,
+      "saveStatus": 409,
+      "alreadyMapped": true
+    }
+  ],
+  "notes": [
+    "Record already present before test: false"
+  ]
+}
+{
+  "level": "Distributor",
+  "tab": "User List",
+  "email": "assignperform@gmail.com",
+  "flow": [
+    {
+      "label": "Page Load - Sign In page",
+      "ms": 3203,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Login",
+      "ms": 2033,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Navigate to Distributor > User List",
+      "ms": 12148,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Search (\"a\")",
+      "ms": 435,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Filter (value=\"a\")",
+      "ms": 1063,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Sort (click column header)",
+      "ms": 340,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Page size change (25 / page)",
+      "ms": 425,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Add User record (\"assignperform@gmail.com\")",
+      "ms": 4666,
+      "ok": false,
+      "error": "ALREADY_MAPPED",
+      "extra": null,
+      "saveStatus": 409,
+      "alreadyMapped": true
+    }
+  ],
+  "notes": [
+    "Record already present before test: false"
+  ]
+}
+{
+  "level": "Partner",
+  "tab": "User List",
+  "email": "assignperform@gmail.com",
+  "flow": [
+    {
+      "label": "Page Load - Sign In page",
+      "ms": 3100,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Login",
+      "ms": 1487,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Navigate to Partner > User List",
+      "ms": 16195,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Search (\"a\")",
+      "ms": 445,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Filter (value=\"a\")",
+      "ms": 1053,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Sort (click column header)",
+      "ms": 338,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Page size change (25 / page)",
+      "ms": 424,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Add User record (\"assignperform@gmail.com\")",
+      "ms": 4677,
+      "ok": false,
+      "error": "ALREADY_MAPPED",
+      "extra": null,
+      "saveStatus": 409,
+      "alreadyMapped": true
+    }
+  ],
+  "notes": [
+    "Record already present before test: false"
+  ]
+}
+{
+  "level": "Client",
+  "tab": "User List",
+  "email": "assignperform@gmail.com",
+  "flow": [
+    {
+      "label": "Page Load - Sign In page",
+      "ms": 3095,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Login",
+      "ms": 1487,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Navigate to Client > User List",
+      "ms": 20786,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Search (\"a\")",
+      "ms": 423,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Filter (value=\"a\")",
+      "ms": 1027,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Sort (click column header)",
+      "ms": 353,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Page size change (25 / page)",
+      "ms": 424,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Add User record (\"assignperform@gmail.com\")",
+      "ms": 4671,
+      "ok": false,
+      "error": "ALREADY_MAPPED",
+      "extra": null,
+      "saveStatus": 409,
+      "alreadyMapped": true
+    }
+  ],
+  "notes": [
+    "Record already present before test: false"
+  ]
+}
+{
+  "level": "BA",
+  "tab": "BA List",
+  "email": "assignperform@gmail.com",
+  "flow": [
+    {
+      "label": "Page Load - Sign In page",
+      "ms": 3195,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Login",
+      "ms": 1485,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Navigate to BA > BA List",
+      "ms": 21214,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Search (\"a\")",
+      "ms": 437,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Filter (value=\"a\")",
+      "ms": 1012,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Sort (click column header)",
+      "ms": 342,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Page size change (25 / page)",
+      "ms": 419,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Add BA record (\"assignperform@gmail.com\")",
+      "ms": 27701,
+      "ok": true,
+      "error": null,
+      "saveStatus": 200,
+      "alreadyMapped": false
+    },
+    {
+      "label": "Delete record (\"assignperform@gmail.com\") + grid reload",
+      "ms": 27682,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Verify delete behavior — re-Add same email (\"assignperform@gmail.com\")",
+      "ms": 55995,
+      "ok": true,
+      "error": null,
+      "extra": {
+        "hardDelete": true,
+        "detail": "Re-Add succeeded cleanly — Delete is a genuine HARD delete."
+      }
+    }
+  ],
+  "notes": [
+    "Record already present before test: false",
+    "Ran Add-then-Delete (record was absent) so the account ends unmapped, same as before the test.",
+    "Delete behavior: Re-Add succeeded cleanly — Delete is a genuine HARD delete."
+  ]
+}
+
+
+Saved to D:\FlexForce\FlexForce_Automation\scripts\performance-report\results\after-fix-timematched-userlist-ba-v2-1784226000200.json

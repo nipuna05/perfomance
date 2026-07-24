@@ -1,0 +1,591 @@
+
+########## Root (m.wanninayaka@h2compute.com) ##########
+{
+  "role": "Root",
+  "username": "m.wanninayaka@h2compute.com",
+  "gridPrefix": "LIC_Admin_List_Grid_1",
+  "permission": {
+    "hasAdd": true,
+    "hasDelete": true,
+    "items": [
+      "Add",
+      "Delete"
+    ]
+  },
+  "flow": [
+    {
+      "label": "Login",
+      "ms": 10823,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Page Load - License Management",
+      "ms": 1677,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Breadcrumb tab navigation -> Dashboard1.2",
+      "ms": 634,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Breadcrumb tab navigation -> License Management",
+      "ms": 663,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Search (\"a\")",
+      "ms": 454,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Filter (value=\"a\")",
+      "ms": 807,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Sort (click column header)",
+      "ms": 393,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Page size change (25 / page)",
+      "ms": 439,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Add record (\"PerfTest_Root_1784197039293\")",
+      "ms": 3235,
+      "ok": false,
+      "error": "BLOCKED: Add form Name field stayed disabled (known live defect — backend 404 on /api/license-mgt/lic-type lookup for this Add form). Add/Delete/grid-reload-after-delete not measurable until this is fixed.",
+      "extra": null,
+      "name": "PerfTest_Root_1784197039293"
+    }
+  ],
+  "pagewise": [
+    {
+      "label": "Page Load - License Management",
+      "ms": 2163,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Search (\"a\")",
+      "ms": 429,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Filter (value=\"a\")",
+      "ms": 1063,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Sort (click column header)",
+      "ms": 385,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Page size change (25 / page)",
+      "ms": 443,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Breadcrumb tab navigation -> Dashboard1.2",
+      "ms": 640,
+      "ok": true,
+      "error": null
+    }
+  ],
+  "notes": [
+    "Grid detected: LIC_Admin_List_Grid_1",
+    "Permissions on landing grid: Add=true, Delete=true, items=[\"Add\",\"Delete\"]",
+    "Add failed — skipped delete/grid-reload measurement for this role."
+  ]
+}
+
+########## Admin (adminperform@gmail.com) ##########
+{
+  "role": "Admin",
+  "username": "adminperform@gmail.com",
+  "gridPrefix": "LIC_Admin_List_Grid_1",
+  "permission": {
+    "hasAdd": true,
+    "hasDelete": true,
+    "items": [
+      "Add",
+      "Delete"
+    ]
+  },
+  "flow": [
+    {
+      "label": "Login",
+      "ms": 7716,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Page Load - License Management",
+      "ms": 1672,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Breadcrumb tab navigation -> Dashboard1.2",
+      "ms": 5005,
+      "ok": false,
+      "error": "locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#breadCrumb').getByText('Dashboard1.2', { exact: true }).last()\u001b[22m\n",
+      "extra": null
+    },
+    {
+      "label": "Breadcrumb tab navigation -> License Management",
+      "ms": 640,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Search (\"a\")",
+      "ms": 431,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Filter (value=\"a\")",
+      "ms": 1063,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Sort (click column header)",
+      "ms": 370,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Page size change (25 / page)",
+      "ms": 438,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Add record (\"PerfTest_Admin_1784197080285\")",
+      "ms": 6339,
+      "ok": false,
+      "error": "locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('button:has-text(\\'Save\\')').first()\u001b[22m\n",
+      "extra": null,
+      "name": "PerfTest_Admin_1784197080285"
+    }
+  ],
+  "pagewise": [
+    {
+      "label": "Page Load - License Management",
+      "ms": 1978,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Search (\"a\")",
+      "ms": 430,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Filter (value=\"a\")",
+      "ms": 1027,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Sort (click column header)",
+      "ms": 368,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Page size change (25 / page)",
+      "ms": 430,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Breadcrumb tab navigation -> Dashboard1.2",
+      "ms": 5005,
+      "ok": false,
+      "error": "locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#breadCrumb').getByText('Dashboard1.2', { exact: true }).last()\u001b[22m\n",
+      "extra": null
+    }
+  ],
+  "notes": [
+    "Grid detected: LIC_Admin_List_Grid_1",
+    "Permissions on landing grid: Add=true, Delete=true, items=[\"Add\",\"Delete\"]",
+    "Add failed — skipped delete/grid-reload measurement for this role."
+  ]
+}
+
+########## Distributor (distributorperform@gmail.com) ##########
+{
+  "role": "Distributor",
+  "username": "distributorperform@gmail.com",
+  "gridPrefix": "LIC_Distributor_List_Grid_1",
+  "permission": {
+    "hasAdd": true,
+    "hasDelete": true,
+    "items": [
+      "Add",
+      "Delete"
+    ]
+  },
+  "flow": [
+    {
+      "label": "Login",
+      "ms": 7650,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Page Load - License Management",
+      "ms": 1678,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Breadcrumb tab navigation -> Dashboard1.2",
+      "ms": 5013,
+      "ok": false,
+      "error": "locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#breadCrumb').getByText('Dashboard1.2', { exact: true }).last()\u001b[22m\n",
+      "extra": null
+    },
+    {
+      "label": "Breadcrumb tab navigation -> License Management",
+      "ms": 641,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Search (\"a\")",
+      "ms": 443,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Filter (value=\"a\")",
+      "ms": 1077,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Sort (click column header)",
+      "ms": 358,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Page size change (25 / page)",
+      "ms": 424,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Add record (\"PerfTest_Distributor_1784197128441\")",
+      "ms": 6365,
+      "ok": false,
+      "error": "locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('button:has-text(\\'Save\\')').first()\u001b[22m\n",
+      "extra": null,
+      "name": "PerfTest_Distributor_1784197128441"
+    }
+  ],
+  "pagewise": [
+    {
+      "label": "Page Load - License Management",
+      "ms": 1980,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Search (\"a\")",
+      "ms": 432,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Filter (value=\"a\")",
+      "ms": 1055,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Sort (click column header)",
+      "ms": 386,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Page size change (25 / page)",
+      "ms": 431,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Breadcrumb tab navigation -> Dashboard1.2",
+      "ms": 5004,
+      "ok": false,
+      "error": "locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#breadCrumb').getByText('Dashboard1.2', { exact: true }).last()\u001b[22m\n",
+      "extra": null
+    }
+  ],
+  "notes": [
+    "Grid detected: LIC_Distributor_List_Grid_1",
+    "Permissions on landing grid: Add=true, Delete=true, items=[\"Add\",\"Delete\"]",
+    "Add failed — skipped delete/grid-reload measurement for this role."
+  ]
+}
+
+########## Partner (partnerperform@gmail.com) ##########
+{
+  "role": "Partner",
+  "username": "partnerperform@gmail.com",
+  "gridPrefix": "LIC_Partner_List_Grid_1",
+  "permission": {
+    "hasAdd": true,
+    "hasDelete": true,
+    "items": [
+      "Add",
+      "Delete"
+    ]
+  },
+  "flow": [
+    {
+      "label": "Login",
+      "ms": 6246,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Page Load - License Management",
+      "ms": 2238,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Breadcrumb tab navigation -> Dashboard1.2",
+      "ms": 5016,
+      "ok": false,
+      "error": "locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#breadCrumb').getByText('Dashboard1.2', { exact: true }).last()\u001b[22m\n",
+      "extra": null
+    },
+    {
+      "label": "Breadcrumb tab navigation -> License Management",
+      "ms": 640,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Search (\"a\")",
+      "ms": 431,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Filter (value=\"a\")",
+      "ms": 1054,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Sort (click column header)",
+      "ms": 370,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Page size change (25 / page)",
+      "ms": 422,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Add record (\"PerfTest_Partner_1784197175846\")",
+      "ms": 6324,
+      "ok": false,
+      "error": "locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('button:has-text(\\'Save\\')').first()\u001b[22m\n",
+      "extra": null,
+      "name": "PerfTest_Partner_1784197175846"
+    }
+  ],
+  "pagewise": [
+    {
+      "label": "Page Load - License Management",
+      "ms": 1990,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Search (\"a\")",
+      "ms": 432,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Filter (value=\"a\")",
+      "ms": 1041,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Sort (click column header)",
+      "ms": 369,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Page size change (25 / page)",
+      "ms": 426,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Breadcrumb tab navigation -> Dashboard1.2",
+      "ms": 5014,
+      "ok": false,
+      "error": "locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#breadCrumb').getByText('Dashboard1.2', { exact: true }).last()\u001b[22m\n",
+      "extra": null
+    }
+  ],
+  "notes": [
+    "Grid detected: LIC_Partner_List_Grid_1",
+    "Permissions on landing grid: Add=true, Delete=true, items=[\"Add\",\"Delete\"]",
+    "Add failed — skipped delete/grid-reload measurement for this role."
+  ]
+}
+
+########## Client (clientperform@gmail.com) ##########
+{
+  "role": "Client",
+  "username": "clientperform@gmail.com",
+  "gridPrefix": "LIC_Client_List_Grid_1",
+  "permission": {
+    "hasAdd": true,
+    "hasDelete": true,
+    "items": [
+      "Add",
+      "Delete"
+    ]
+  },
+  "flow": [
+    {
+      "label": "Login",
+      "ms": 5220,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Page Load - License Management",
+      "ms": 1726,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Breadcrumb tab navigation -> Dashboard1.2",
+      "ms": 5005,
+      "ok": false,
+      "error": "locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#breadCrumb').getByText('Dashboard1.2', { exact: true }).last()\u001b[22m\n",
+      "extra": null
+    },
+    {
+      "label": "Breadcrumb tab navigation -> License Management",
+      "ms": 632,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Search (\"a\")",
+      "ms": 427,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Filter (value=\"a\")",
+      "ms": 1080,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Sort (click column header)",
+      "ms": 357,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Page size change (25 / page)",
+      "ms": 436,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Add record (\"PerfTest_Client_1784197221758\")",
+      "ms": 6389,
+      "ok": false,
+      "error": "locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('button:has-text(\\'Save\\')').first()\u001b[22m\n",
+      "extra": null,
+      "name": "PerfTest_Client_1784197221758"
+    }
+  ],
+  "pagewise": [
+    {
+      "label": "Page Load - License Management",
+      "ms": 1987,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Search (\"a\")",
+      "ms": 432,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Filter (value=\"a\")",
+      "ms": 1044,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Sort (click column header)",
+      "ms": 384,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Page size change (25 / page)",
+      "ms": 418,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Breadcrumb tab navigation -> Dashboard1.2",
+      "ms": 5013,
+      "ok": false,
+      "error": "locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#breadCrumb').getByText('Dashboard1.2', { exact: true }).last()\u001b[22m\n",
+      "extra": null
+    }
+  ],
+  "notes": [
+    "Grid detected: LIC_Client_List_Grid_1",
+    "Permissions on landing grid: Add=true, Delete=true, items=[\"Add\",\"Delete\"]",
+    "Add failed — skipped delete/grid-reload measurement for this role."
+  ]
+}
+
+
+Saved results to D:\FlexForce\FlexForce_Automation\scripts\performance-report\results\after-fix-timematched-round2-1784225000000.json

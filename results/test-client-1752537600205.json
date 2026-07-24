@@ -1,0 +1,66 @@
+{
+  "runLabel": "test-client",
+  "runTimestamp": "1752537600205",
+  "baseUrl": "https://hrm2-uidemo2-it.h2software.nl",
+  "results": [
+    {
+      "level": "Client",
+      "tab": "User List",
+      "email": "client.user1@test.com",
+      "flow": [
+        {
+          "label": "Login",
+          "ms": 4907,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Navigate to Client > User List",
+          "ms": 20340,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Search (\"a\")",
+          "ms": 420,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Filter (value=\"a\")",
+          "ms": 994,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Sort (click column header)",
+          "ms": 326,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Page size change (25 / page)",
+          "ms": 422,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Add User record (\"client.user1@test.com\")",
+          "ms": 26471,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Delete record (\"client.user1@test.com\") + grid reload",
+          "ms": 26482,
+          "ok": true,
+          "error": null
+        }
+      ],
+      "notes": [
+        "Record already present before test: false",
+        "Ran Add-then-Delete (record was absent) so the account ends unmapped, same as before the test."
+      ]
+    }
+  ]
+}

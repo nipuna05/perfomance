@@ -1,0 +1,126 @@
+{
+  "runLabel": "test-run",
+  "runTimestamp": "1752451200000",
+  "baseUrl": "https://hrm2-uidemo2-it.h2software.nl",
+  "results": [
+    {
+      "role": "Root",
+      "username": "m.wanninayaka@h2compute.com",
+      "gridPrefix": "LIC_Admin_List_Grid_1",
+      "permission": {
+        "hasAdd": true,
+        "hasDelete": true,
+        "items": [
+          "Add",
+          "Delete"
+        ]
+      },
+      "flow": [
+        {
+          "label": "Login",
+          "ms": 7767,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Page Load - License Management",
+          "ms": 2159,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Breadcrumb tab navigation -> Dashboard1.2",
+          "ms": 5009,
+          "ok": false,
+          "error": "locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#breadCrumb').getByText('Dashboard1.2', { exact: true }).last()\u001b[22m\n\u001b[2m    - locator resolved to <span class=\"\">Dashboard1.2</span>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    - waiting for element to be visible, ",
+          "extra": null
+        },
+        {
+          "label": "Breadcrumb tab navigation -> License Management",
+          "ms": 650,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Search (\"a\")",
+          "ms": 419,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Filter (value=\"a\")",
+          "ms": 5014,
+          "ok": false,
+          "error": "locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.tab-content-active [id$=\\'-btn-filter\\']').first()\u001b[22m\n\u001b[2m    - locator resolved to <button id=\"LIC_Admin_List_Grid_1-btn-filter\" class=\"flex items-center gap-1 px-2.5 py-1.5 rounded-md text-xs font-medium border trans",
+          "extra": null
+        },
+        {
+          "label": "Sort (click column header)",
+          "ms": 437,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Page size change (25 / page)",
+          "ms": 3252,
+          "ok": false,
+          "error": "locator.click: Timeout 3000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('text=\"25 / page\"').last()\u001b[22m\n\u001b[2m    - locator resolved to <option value=\"25\">25 / page</option>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m     ",
+          "extra": null
+        },
+        {
+          "label": "Add record (\"PerfTest_Root_1784014745409\")",
+          "ms": 31210,
+          "ok": false,
+          "error": "locator.fill: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('input[placeholder$=\\'Name\\']').first()\u001b[22m\n\u001b[2m    - locator resolved to <input disabled value=\"\" type=\"text\" autocomplete=\"off\" placeholder=\"Admin Name\" id=\"LIC_Admin_Details_Inputbox_Name_1\" class=\"input input-md h-8 f",
+          "extra": null,
+          "name": "PerfTest_Root_1784014745409"
+        }
+      ],
+      "pagewise": [
+        {
+          "label": "Page Load - License Management",
+          "ms": 1908,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Search (\"a\")",
+          "ms": 415,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Filter (value=\"a\")",
+          "ms": 1031,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Sort (click column header)",
+          "ms": 353,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Page size change (25 / page)",
+          "ms": 3281,
+          "ok": false,
+          "error": "locator.click: Timeout 3000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('text=\"25 / page\"').last()\u001b[22m\n\u001b[2m    - locator resolved to <option value=\"25\">25 / page</option>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m     ",
+          "extra": null
+        },
+        {
+          "label": "Breadcrumb tab navigation -> Dashboard1.2",
+          "ms": 5013,
+          "ok": false,
+          "error": "locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#breadCrumb').getByText('Dashboard1.2', { exact: true }).last()\u001b[22m\n\u001b[2m    - locator resolved to <span class=\"\">Dashboard1.2</span>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    - waiting for element to be visible, ",
+          "extra": null
+        }
+      ],
+      "notes": [
+        "Grid detected: LIC_Admin_List_Grid_1",
+        "Permissions on landing grid: Add=true, Delete=true, items=[\"Add\",\"Delete\"]",
+        "Add failed — skipped delete/grid-reload measurement for this role."
+      ]
+    }
+  ]
+}

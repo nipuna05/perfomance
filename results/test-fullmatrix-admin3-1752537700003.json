@@ -1,0 +1,160 @@
+{
+  "runLabel": "test-fullmatrix-admin3",
+  "runTimestamp": "1752537700003",
+  "baseUrl": "https://hrm2-uidemo2-it.h2software.nl",
+  "results": [
+    {
+      "role": "Admin",
+      "landingFlow": [
+        {
+          "label": "Login",
+          "ms": 5295,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Page Load (landing list)",
+          "ms": 2951,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Breadcrumb tab navigation -> Dashboard1.2 -> License Management",
+          "ms": 2687,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Browser back navigation",
+          "ms": 17225,
+          "ok": false,
+          "skipped": false,
+          "error": "Browser back did not restore the grid within 12s — recovered via fresh reload.",
+          "extra": null
+        },
+        {
+          "label": "Search (\"a\")",
+          "ms": 419,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Filter (value=\"a\")",
+          "ms": 988,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Sort (click column header)",
+          "ms": 339,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Group By",
+          "ms": 531,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Page size change (5 / page)",
+          "ms": 421,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Pagination (next page)",
+          "ms": 3,
+          "ok": true,
+          "skipped": true,
+          "error": "No pagination control on this grid.",
+          "extra": null
+        },
+        {
+          "label": "Add/Edit/Delete on landing list",
+          "ms": 0,
+          "ok": false,
+          "skipped": true,
+          "error": "Skipped — this form is affected by the known lic-type 404 defect (see Key Findings); Add/Edit/Delete for this role is verified instead via its own User List / drill-down below."
+        }
+      ],
+      "drilldownFlow": [
+        {
+          "label": "Navigate to own Distributor List",
+          "ms": 0,
+          "ok": true
+        },
+        {
+          "label": "Navigate to Distributor List > (row) > User List",
+          "ms": 0,
+          "ok": true
+        },
+        {
+          "label": "Search (\"a\")",
+          "ms": 422,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Filter (value=\"a\")",
+          "ms": 997,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Sort (click column header)",
+          "ms": 340,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Group By",
+          "ms": 528,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Page size change (5 / page)",
+          "ms": 421,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Pagination (next page)",
+          "ms": 3,
+          "ok": true,
+          "skipped": true,
+          "error": "No pagination control on this grid.",
+          "extra": null
+        },
+        {
+          "label": "Add record (\"distributor.user1@test.com\")",
+          "ms": 17473,
+          "ok": false,
+          "skipped": false,
+          "error": "Record not found in grid after Save (Save may have been rejected server-side).",
+          "extra": null,
+          "email": "distributor.user1@test.com"
+        }
+      ],
+      "notes": [
+        "Landing grid: LIC_Admin_List_Grid_1-search",
+        "Landing-list permission: Add=true, Delete=true, items=[\"Add\",\"Delete\"]",
+        "Distributor List > User List permission: Add=true, Delete=true"
+      ]
+    }
+  ]
+}

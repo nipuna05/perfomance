@@ -1,0 +1,188 @@
+
+########## BA List measurement: Root ##########
+
+########## BA List measurement: Distributor ##########
+{
+  "role": "Root",
+  "username": "m.wanninayaka@h2compute.com",
+  "module": "BA List",
+  "permission": {
+    "hasAdd": true,
+    "hasDelete": true,
+    "items": [
+      "Add",
+      "Delete"
+    ]
+  },
+  "flow": [
+    {
+      "label": "Login",
+      "ms": 7695,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Navigate to BA List (drill-down to a selected client under this role's own org)",
+      "ms": 20765,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Search (\"a\")",
+      "ms": 435,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Filter (value=\"a\")",
+      "ms": 1055,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Sort (click column header)",
+      "ms": 353,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Page size change (25 / page)",
+      "ms": 436,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Add BA record (user account: \"assignperform@gmail.com\")",
+      "ms": 19423,
+      "ok": false,
+      "error": "locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('input[id$=\\'-search\\']').first() to be visible\u001b[22m\n",
+      "emailValue": "assignperform@gmail.com"
+    }
+  ],
+  "pagewise": [
+    {
+      "label": "Page Load - BA List (direct URL, cold)",
+      "ms": 2823,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Search (\"a\")",
+      "ms": 435,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Filter (value=\"a\")",
+      "ms": 1026,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Sort (click column header)",
+      "ms": 361,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Page size change (25 / page)",
+      "ms": 423,
+      "ok": true,
+      "error": null
+    }
+  ],
+  "notes": [
+    "BA List permissions: Add=true, Delete=true, items=[\"Add\",\"Delete\"]",
+    "Add BA failed — skipped delete/grid-reload measurement."
+  ]
+}
+{
+  "role": "Distributor",
+  "username": "distributorperform@gmail.com",
+  "module": "BA List",
+  "permission": {
+    "hasAdd": true,
+    "hasDelete": true,
+    "items": [
+      "Add",
+      "Delete"
+    ]
+  },
+  "flow": [
+    {
+      "label": "Login",
+      "ms": 7813,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Navigate to BA List (drill-down to a selected client under this role's own org)",
+      "ms": 15945,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Search (\"a\")",
+      "ms": 423,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Filter (value=\"a\")",
+      "ms": 1043,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Sort (click column header)",
+      "ms": 343,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Page size change (25 / page)",
+      "ms": 426,
+      "ok": true,
+      "error": null
+    }
+  ],
+  "pagewise": [
+    {
+      "label": "Page Load - BA List (direct URL, cold)",
+      "ms": 2906,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Search (\"a\")",
+      "ms": 423,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Filter (value=\"a\")",
+      "ms": 1004,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Sort (click column header)",
+      "ms": 344,
+      "ok": true,
+      "error": null
+    },
+    {
+      "label": "Page size change (25 / page)",
+      "ms": 422,
+      "ok": true,
+      "error": null
+    }
+  ],
+  "notes": [
+    "BA List permissions: Add=true, Delete=true, items=[\"Add\",\"Delete\"]",
+    "Add/Delete not attempted for this role (read-only coverage only)."
+  ]
+}
+
+
+Saved BA results to D:\FlexForce\FlexForce_Automation\scripts\performance-report\results\after-fix-timematched-ba-1784220000100.json

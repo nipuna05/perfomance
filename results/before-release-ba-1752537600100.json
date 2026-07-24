@@ -1,0 +1,165 @@
+{
+  "runLabel": "before-release-ba",
+  "runTimestamp": "1752537600100",
+  "baseUrl": "https://hrm2-uidemo2-it.h2software.nl",
+  "module": "BA List",
+  "results": [
+    {
+      "role": "Root",
+      "username": "m.wanninayaka@h2compute.com",
+      "module": "BA List",
+      "permission": {
+        "hasAdd": true,
+        "hasDelete": true,
+        "items": [
+          "Add",
+          "Delete"
+        ]
+      },
+      "flow": [
+        {
+          "label": "Login",
+          "ms": 6113,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Navigate to BA List (drill-down: Admin > Distributor > Partner > Client > BA)",
+          "ms": 33431,
+          "ok": false,
+          "error": "locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#breadCrumb').getByText('Distributor List', { exact: true }).last()\u001b[22m\n"
+        },
+        {
+          "label": "Search (\"a\")",
+          "ms": 422,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Filter (value=\"a\")",
+          "ms": 1006,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Sort (click column header)",
+          "ms": 479,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Page size change (25 / page)",
+          "ms": 421,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Add BA record (user account: \"distributor.user10@test.com\")",
+          "ms": 6320,
+          "ok": false,
+          "error": "locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('button:has-text(\\'Save\\')').first()\u001b[22m\n",
+          "emailValue": "distributor.user10@test.com"
+        }
+      ],
+      "pagewise": [
+        {
+          "label": "Page Load - BA List (direct URL, cold)",
+          "ms": 1914,
+          "ok": true,
+          "error": null
+        }
+      ],
+      "notes": [
+        "BA List permissions: Add=true, Delete=true, items=[\"Add\",\"Delete\"]",
+        "Add BA failed — skipped delete/grid-reload measurement.",
+        "Fatal error during measurement: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('input[id$=\\'-search\\']').first() to be visible\u001b[22m\n"
+      ]
+    },
+    {
+      "role": "Distributor",
+      "username": "T.Thotamune@intregation.com",
+      "module": "BA List",
+      "permission": {
+        "hasAdd": false,
+        "hasDelete": false,
+        "items": [
+          "No actions available"
+        ]
+      },
+      "flow": [
+        {
+          "label": "Login",
+          "ms": 5819,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Navigate to BA List (drill-down: Admin > Distributor > Partner > Client > BA)",
+          "ms": 12007,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Search (\"a\")",
+          "ms": 437,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Filter (value=\"a\")",
+          "ms": 1023,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Sort (click column header)",
+          "ms": 338,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Page size change (25 / page)",
+          "ms": 422,
+          "ok": true,
+          "error": null
+        }
+      ],
+      "pagewise": [
+        {
+          "label": "Page Load - BA List (direct URL, cold)",
+          "ms": 2144,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Search (\"a\")",
+          "ms": 424,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Filter (value=\"a\")",
+          "ms": 977,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Sort (click column header)",
+          "ms": 666,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Page size change (25 / page)",
+          "ms": 422,
+          "ok": true,
+          "error": null
+        }
+      ],
+      "notes": [
+        "BA List permissions: Add=false, Delete=false, items=[\"No actions available\"]",
+        "Add/Delete not attempted for this role (read-only coverage only)."
+      ]
+    }
+  ]
+}

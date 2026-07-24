@@ -1,0 +1,62 @@
+{
+  "runLabel": "after-release-admin2",
+  "runTimestamp": "1784091707000",
+  "baseUrl": "https://hrm2-uidemo2-it.h2software.nl",
+  "results": [
+    {
+      "level": "Admin",
+      "tab": "User List",
+      "email": "distributor.manager2@test.com",
+      "flow": [
+        {
+          "label": "Login",
+          "ms": 4520,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Navigate to Admin > User List",
+          "ms": 6932,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Search (\"a\")",
+          "ms": 419,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Filter (value=\"a\")",
+          "ms": 1000,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Sort (click column header)",
+          "ms": 325,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Page size change (25 / page)",
+          "ms": 422,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Add User record (\"distributor.manager2@test.com\")",
+          "ms": 4565,
+          "ok": false,
+          "error": "ALREADY_MAPPED",
+          "extra": null,
+          "saveStatus": 409,
+          "alreadyMapped": true
+        }
+      ],
+      "notes": [
+        "Record already present before test: false"
+      ]
+    }
+  ]
+}

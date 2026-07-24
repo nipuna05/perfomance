@@ -1,0 +1,68 @@
+{
+  "runLabel": "after-release-admin",
+  "runTimestamp": "1784091706700",
+  "baseUrl": "https://hrm2-uidemo2-it.h2software.nl",
+  "results": [
+    {
+      "level": "Admin",
+      "tab": "User List",
+      "email": "service@hrmforce.com",
+      "flow": [
+        {
+          "label": "Login",
+          "ms": 4757,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Navigate to Admin > User List",
+          "ms": 6891,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Search (\"a\")",
+          "ms": 419,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Filter (value=\"a\")",
+          "ms": 979,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Sort (click column header)",
+          "ms": 342,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Page size change (25 / page)",
+          "ms": 424,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Add User record (\"service@hrmforce.com\")",
+          "ms": 13044,
+          "ok": false,
+          "error": "Record not found in grid after Save (Save may have been rejected server-side).",
+          "extra": null
+        },
+        {
+          "label": "Delete record (\"service@hrmforce.com\") + grid reload",
+          "ms": 8826,
+          "ok": false,
+          "error": "locator.waitFor: Timeout 8000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.tab-content-active tbody tr').filter({ hasText: 'service@hrmforce.com' }).first() to be visible\u001b[22m\n",
+          "extra": null
+        }
+      ],
+      "notes": [
+        "Record already present before test: false",
+        "Ran Add-then-Delete (record was absent) so the account ends unmapped, same as before the test."
+      ]
+    }
+  ]
+}

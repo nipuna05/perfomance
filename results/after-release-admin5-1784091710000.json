@@ -1,0 +1,79 @@
+{
+  "runLabel": "after-release-admin5",
+  "runTimestamp": "1784091710000",
+  "baseUrl": "https://hrm2-uidemo2-it.h2software.nl",
+  "results": [
+    {
+      "level": "Admin",
+      "tab": "User List",
+      "email": "T.Thotamune@intregation.com",
+      "flow": [
+        {
+          "label": "Login",
+          "ms": 4987,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Navigate to Admin > User List",
+          "ms": 6923,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Search (\"a\")",
+          "ms": 422,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Filter (value=\"a\")",
+          "ms": 1013,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Sort (click column header)",
+          "ms": 338,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Page size change (25 / page)",
+          "ms": 421,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Add User record (\"T.Thotamune@intregation.com\")",
+          "ms": 13031,
+          "ok": true,
+          "error": null,
+          "saveStatus": 200,
+          "alreadyMapped": false
+        },
+        {
+          "label": "Delete record (\"T.Thotamune@intregation.com\") + grid reload",
+          "ms": 13094,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Verify delete behavior — re-Add same email (\"T.Thotamune@intregation.com\")",
+          "ms": 4543,
+          "ok": true,
+          "error": null,
+          "extra": {
+            "hardDelete": false,
+            "detail": "Re-Add rejected with \"already mapped\" — Delete is a SOFT delete; the mapping row still exists server-side even though the UI grid hides it."
+          }
+        }
+      ],
+      "notes": [
+        "Record already present before test: false",
+        "Ran Add-then-Delete (record was absent) so the account ends unmapped, same as before the test.",
+        "Delete behavior: Re-Add rejected with \"already mapped\" — Delete is a SOFT delete; the mapping row still exists server-side even though the UI grid hides it."
+      ]
+    }
+  ]
+}

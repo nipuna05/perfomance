@@ -1,0 +1,302 @@
+{
+  "runLabel": "before-release-userlist-ba",
+  "runTimestamp": "1752537600300",
+  "baseUrl": "https://hrm2-uidemo2-it.h2software.nl",
+  "results": [
+    {
+      "level": "Admin",
+      "tab": "User List",
+      "email": "service@hrmforce.com",
+      "flow": [
+        {
+          "label": "Login",
+          "ms": 5285,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Navigate to Admin > User List",
+          "ms": 6873,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Search (\"a\")",
+          "ms": 418,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Filter (value=\"a\")",
+          "ms": 977,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Sort (click column header)",
+          "ms": 339,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Page size change (25 / page)",
+          "ms": 422,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Add User record (\"service@hrmforce.com\")",
+          "ms": 13026,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Delete record (\"service@hrmforce.com\") + grid reload",
+          "ms": 13124,
+          "ok": true,
+          "error": null
+        }
+      ],
+      "notes": [
+        "Record already present before test: false",
+        "Ran Add-then-Delete (record was absent) so the account ends unmapped, same as before the test."
+      ]
+    },
+    {
+      "level": "Distributor",
+      "tab": "User List",
+      "email": "distributor.user1@test.com",
+      "flow": [
+        {
+          "label": "Login",
+          "ms": 5102,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Navigate to Distributor > User List",
+          "ms": 11349,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Search (\"a\")",
+          "ms": 423,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Filter (value=\"a\")",
+          "ms": 994,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Sort (click column header)",
+          "ms": 340,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Page size change (25 / page)",
+          "ms": 421,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Add User record (\"distributor.user1@test.com\")",
+          "ms": 17508,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Delete record (\"distributor.user1@test.com\") + grid reload",
+          "ms": 18431,
+          "ok": true,
+          "error": null
+        }
+      ],
+      "notes": [
+        "Record already present before test: false",
+        "Ran Add-then-Delete (record was absent) so the account ends unmapped, same as before the test."
+      ]
+    },
+    {
+      "level": "Partner",
+      "tab": "User List",
+      "email": "partner.user1@test.com",
+      "flow": [
+        {
+          "label": "Login",
+          "ms": 5376,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Navigate to Partner > User List",
+          "ms": 15854,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Search (\"a\")",
+          "ms": 422,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Filter (value=\"a\")",
+          "ms": 998,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Sort (click column header)",
+          "ms": 340,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Page size change (25 / page)",
+          "ms": 422,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Add User record (\"partner.user1@test.com\")",
+          "ms": 22044,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Delete record (\"partner.user1@test.com\") + grid reload",
+          "ms": 22006,
+          "ok": true,
+          "error": null
+        }
+      ],
+      "notes": [
+        "Record already present before test: false",
+        "Ran Add-then-Delete (record was absent) so the account ends unmapped, same as before the test."
+      ]
+    },
+    {
+      "level": "Client",
+      "tab": "User List",
+      "email": "client.user1@test.com",
+      "flow": [
+        {
+          "label": "Login",
+          "ms": 4907,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Navigate to Client > User List",
+          "ms": 20340,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Search (\"a\")",
+          "ms": 420,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Filter (value=\"a\")",
+          "ms": 994,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Sort (click column header)",
+          "ms": 326,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Page size change (25 / page)",
+          "ms": 422,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Add User record (\"client.user1@test.com\")",
+          "ms": 26471,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Delete record (\"client.user1@test.com\") + grid reload",
+          "ms": 26482,
+          "ok": true,
+          "error": null
+        }
+      ],
+      "notes": [
+        "Record already present before test: false",
+        "Ran Add-then-Delete (record was absent) so the account ends unmapped, same as before the test."
+      ]
+    },
+    {
+      "level": "BA",
+      "tab": "BA List",
+      "email": "partner.user10@test.com",
+      "flow": [
+        {
+          "label": "Login",
+          "ms": 6093,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Navigate to BA > BA List",
+          "ms": 20300,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Search (\"a\")",
+          "ms": 421,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Filter (value=\"a\")",
+          "ms": 981,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Sort (click column header)",
+          "ms": 339,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Page size change (25 / page)",
+          "ms": 423,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Add BA record (\"partner.user10@test.com\")",
+          "ms": 27361,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Delete record (\"partner.user10@test.com\") + grid reload",
+          "ms": 26545,
+          "ok": true,
+          "error": null
+        }
+      ],
+      "notes": [
+        "Record already present before test: false",
+        "Ran Add-then-Delete (record was absent) so the account ends unmapped, same as before the test."
+      ]
+    }
+  ]
+}

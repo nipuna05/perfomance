@@ -1,0 +1,173 @@
+{
+  "runLabel": "test-fullmatrix-partner",
+  "runTimestamp": "1752537700013",
+  "baseUrl": "https://hrm2-uidemo2-it.h2software.nl",
+  "results": [
+    {
+      "role": "Partner",
+      "landingFlow": [
+        {
+          "label": "Login",
+          "ms": 7128,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Page Load (landing list)",
+          "ms": 3013,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Breadcrumb tab navigation -> Dashboard1.2 -> License Management",
+          "ms": 2706,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Browser back navigation",
+          "ms": 2857,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Search (\"a\")",
+          "ms": 418,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Filter (value=\"a\")",
+          "ms": 996,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Sort (click column header)",
+          "ms": 324,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Group By",
+          "ms": 520,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Page size change (5 / page)",
+          "ms": 419,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Pagination (next page)",
+          "ms": 2,
+          "ok": true,
+          "skipped": true,
+          "error": "No pagination control on this grid.",
+          "extra": null
+        },
+        {
+          "label": "Add/Edit/Delete on landing list",
+          "ms": 0,
+          "ok": false,
+          "skipped": true,
+          "error": "Skipped — this form is affected by the known lic-type 404 defect (see Key Findings); Add/Edit/Delete for this role is verified instead via its own User List / drill-down below."
+        }
+      ],
+      "drilldownFlow": [
+        {
+          "label": "Navigate to own Client List",
+          "ms": 0,
+          "ok": true
+        },
+        {
+          "label": "Navigate to Client List > (row) > User List",
+          "ms": 0,
+          "ok": true
+        },
+        {
+          "label": "Search (\"a\")",
+          "ms": 421,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Filter (value=\"a\")",
+          "ms": 982,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Sort (click column header)",
+          "ms": 342,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Group By",
+          "ms": 528,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Page size change (5 / page)",
+          "ms": 418,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Pagination (next page)",
+          "ms": 2,
+          "ok": true,
+          "skipped": true,
+          "error": "No pagination control on this grid.",
+          "extra": null
+        },
+        {
+          "label": "Add record (\"client.user1@test.com\")",
+          "ms": 15371,
+          "ok": true,
+          "skipped": false,
+          "error": null,
+          "email": "client.user1@test.com"
+        },
+        {
+          "label": "Edit record (\"client.user1@test.com\")",
+          "ms": 3989,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Delete record (\"client.user1@test.com\") + grid reload",
+          "ms": 4613,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        }
+      ],
+      "notes": [
+        "Landing grid: LIC_Partner_List_Grid_1-search",
+        "Landing-list permission: Add=true, Delete=true, items=[\"Add\",\"Delete\"]",
+        "Client List > User List permission: Add=true, Delete=true",
+        "Verified: Partner CAN add a lower-tier user (client.user1@test.com) at Client List > User List — matches the stated rule \"Partner can only add users below their role\"."
+      ]
+    }
+  ]
+}

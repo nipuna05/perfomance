@@ -1,0 +1,145 @@
+{
+  "runLabel": "test-fullmatrix-distributor5",
+  "runTimestamp": "1752537700012",
+  "baseUrl": "https://hrm2-uidemo2-it.h2software.nl",
+  "results": [
+    {
+      "role": "Distributor",
+      "landingFlow": [
+        {
+          "label": "Login",
+          "ms": 6002,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Page Load (landing list)",
+          "ms": 2942,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Breadcrumb tab navigation -> Dashboard1.2 -> License Management",
+          "ms": 2752,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Browser back navigation",
+          "ms": 2888,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Search (\"a\")",
+          "ms": 420,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Filter (value=\"a\")",
+          "ms": 982,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Sort (click column header)",
+          "ms": 339,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Group By",
+          "ms": 531,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Page size change (5 / page)",
+          "ms": 419,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Pagination (next page)",
+          "ms": 3,
+          "ok": true,
+          "skipped": true,
+          "error": "No pagination control on this grid.",
+          "extra": null
+        }
+      ],
+      "drilldownFlow": [
+        {
+          "label": "Navigate to own Partner List",
+          "ms": 0,
+          "ok": true
+        },
+        {
+          "label": "Navigate to Partner List > (row) > User List",
+          "ms": 0,
+          "ok": true
+        },
+        {
+          "label": "Search (\"a\")",
+          "ms": 425,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Filter (value=\"a\")",
+          "ms": 995,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Sort (click column header)",
+          "ms": 328,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Group By",
+          "ms": 531,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Page size change (5 / page)",
+          "ms": 420,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Pagination (next page)",
+          "ms": 3,
+          "ok": true,
+          "skipped": true,
+          "error": "No pagination control on this grid.",
+          "extra": null
+        }
+      ],
+      "notes": [
+        "Landing grid: LIC_Distributor_List_Grid_1-search",
+        "Landing-list permission: Add=false, Delete=false, items=[\"No actions available\"]",
+        "No Add/Delete permission on the landing list for this role — expected (permission-based).",
+        "Partner List > User List permission: Add=false, Delete=false",
+        "Distributor did NOT have Add permission at Partner List > User List — differs from the stated rule; worth a follow-up with the dev team."
+      ]
+    }
+  ]
+}

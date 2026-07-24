@@ -1,0 +1,62 @@
+{
+  "runLabel": "after-release-admin4",
+  "runTimestamp": "1784091709000",
+  "baseUrl": "https://hrm2-uidemo2-it.h2software.nl",
+  "results": [
+    {
+      "level": "Admin",
+      "tab": "User List",
+      "email": "performancetest1@gmail.com",
+      "flow": [
+        {
+          "label": "Login",
+          "ms": 5004,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Navigate to Admin > User List",
+          "ms": 6892,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Search (\"a\")",
+          "ms": 421,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Filter (value=\"a\")",
+          "ms": 996,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Sort (click column header)",
+          "ms": 339,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Page size change (25 / page)",
+          "ms": 419,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Add User record (\"performancetest1@gmail.com\")",
+          "ms": 13036,
+          "ok": false,
+          "error": "Record not found in grid after Save (server responded 404: {\"type\":\"https://tools.ietf.org/html/rfc7231#section-6.5.4\",\"title\":\"Users.UserNotFoundByEmail\",\"status\":404,\"detail\":\"Incorrect username\",\"traceId\":\").",
+          "extra": null,
+          "saveStatus": 404,
+          "alreadyMapped": false
+        }
+      ],
+      "notes": [
+        "Record already present before test: false"
+      ]
+    }
+  ]
+}

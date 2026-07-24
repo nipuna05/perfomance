@@ -1,0 +1,31 @@
+{
+  "description": "Rolling history of key-metric averages (Login/Page Load/Search/Filter/Sort/Page size, seconds, averaged across Root/Admin/Distributor/Partner/Client) for the main measure.mjs flow. Append one entry per completed, trustworthy run. Excludes the 2026-07-15 10:56am-12:26pm after-release attempt (time-of-day mismatch vs baseline, superseded by the time-matched run same day).",
+  "runs": [
+    {
+      "runLabel": "before-release",
+      "resultFile": "before-release-FINAL.json",
+      "date": "2026-07-14",
+      "timeWindow": "13:35-16:46",
+      "role": "baseline",
+      "metrics": { "login": 6.15, "pageLoad": 2.13, "tabNav": 0.65, "search": 0.42, "filter": 0.86, "sort": 0.34, "pageSize": 0.42 }
+    },
+    {
+      "runLabel": "after-release-timematched",
+      "resultFile": "after-release-timematched-1784100000000.json",
+      "date": "2026-07-15",
+      "timeWindow": "13:35-16:46",
+      "role": "superseded",
+      "metrics": { "login": 5.69, "pageLoad": 1.60, "tabNav": 0.63, "search": 0.42, "filter": 0.95, "sort": 0.35, "pageSize": 0.42 },
+      "notes": "Time-matched to the before-release window. Was the trustworthy after-release comparison point until the dev team shipped a further release on 2026-07-16 — superseded by the entry below."
+    },
+    {
+      "runLabel": "after-fix-timematched",
+      "resultFile": "after-release-FINAL.json",
+      "date": "2026-07-16",
+      "timeWindow": "14:47-~16:xx",
+      "role": "current",
+      "metrics": { "login": 8.59, "pageLoad": 2.27, "tabNav": 0.64, "search": 0.42, "filter": 1.02, "sort": 0.38, "pageSize": 0.44 },
+      "notes": "Dev team shipped a further release before this run, reportedly with possible performance impact. Time-matched to the 2026-07-14 baseline window. Login regressed sharply across every role (+15% to +97%); Filter also mostly regressed; Page Load mixed. Compared against the ORIGINAL 2026-07-14 before-release baseline (user's explicit choice, to see the full before-vs-now picture across both releases)."
+    }
+  ]
+}

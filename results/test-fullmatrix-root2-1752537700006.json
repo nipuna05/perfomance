@@ -1,0 +1,153 @@
+{
+  "runLabel": "test-fullmatrix-root2",
+  "runTimestamp": "1752537700006",
+  "baseUrl": "https://hrm2-uidemo2-it.h2software.nl",
+  "results": [
+    {
+      "role": "Root",
+      "landingFlow": [
+        {
+          "label": "Login",
+          "ms": 4559,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Page Load (landing list)",
+          "ms": 2410,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Breadcrumb tab navigation -> Dashboard1.2 -> License Management",
+          "ms": 2670,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Browser back navigation",
+          "ms": 2861,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Search (\"a\")",
+          "ms": 419,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Filter (value=\"a\")",
+          "ms": 1007,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Sort (click column header)",
+          "ms": 353,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Group By",
+          "ms": 532,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Page size change (5 / page)",
+          "ms": 422,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Pagination (next page)",
+          "ms": 530,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Add/Edit/Delete on landing list",
+          "ms": 0,
+          "ok": false,
+          "skipped": true,
+          "error": "Skipped — this form is affected by the known lic-type 404 defect (see Key Findings); Add/Edit/Delete for this role is verified instead via its own User List / drill-down below."
+        }
+      ],
+      "drilldownFlow": [
+        {
+          "label": "Navigate to (own admin row) > User List",
+          "ms": 0,
+          "ok": true
+        },
+        {
+          "label": "Search (\"a\")",
+          "ms": 422,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Filter (value=\"a\")",
+          "ms": 997,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Sort (click column header)",
+          "ms": 325,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Group By",
+          "ms": 516,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Page size change (5 / page)",
+          "ms": 422,
+          "ok": true,
+          "skipped": false,
+          "error": null
+        },
+        {
+          "label": "Pagination (next page)",
+          "ms": 2,
+          "ok": true,
+          "skipped": true,
+          "error": "No pagination control on this grid.",
+          "extra": null
+        },
+        {
+          "label": "Add record (\"service@hrmforce.com\")",
+          "ms": 12128,
+          "ok": false,
+          "skipped": false,
+          "error": "Record not found in grid after Save (server responded 200: {\"data\":[{\"userId\":108,\"userAccount\":\"service@hrmforce.com\",\"userName\":\"service@hrmforce.com\",\"licId\":2,\"sdTypeId\":13,\"sdTypeName\":\"Admin\",\"sdTypeOrde).",
+          "extra": null,
+          "email": "service@hrmforce.com"
+        }
+      ],
+      "notes": [
+        "Landing grid: LIC_Admin_List_Grid_1-search",
+        "Landing-list permission: Add=true, Delete=true, items=[\"Add\",\"Delete\"]",
+        "Admin List > (row) > User List permission: Add=true, Delete=true"
+      ]
+    }
+  ]
+}

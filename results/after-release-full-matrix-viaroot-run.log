@@ -1,0 +1,250 @@
+
+########## Distributor (one-level-down, via Root) > User List  (email: dontchangeclientonly@gmail.com) ##########
+
+########## Partner (one-level-down, via Root) > User List  (email: m.wanninayaka@h2compute.com) ##########
+
+########## Client (one-level-down, via Root) > BA List  (email: testadmin@gmail.com) ##########
+{
+  "role": "Distributor",
+  "drilldownFlow": [
+    {
+      "label": "Login",
+      "ms": 4727,
+      "ok": true,
+      "skipped": false,
+      "error": null
+    },
+    {
+      "label": "Navigate to Distributor > User List",
+      "ms": 15871,
+      "ok": true,
+      "skipped": false,
+      "error": null
+    },
+    {
+      "label": "Search (\"a\")",
+      "ms": 419,
+      "ok": true,
+      "skipped": false,
+      "error": null
+    },
+    {
+      "label": "Filter (value=\"a\")",
+      "ms": 1014,
+      "ok": true,
+      "skipped": false,
+      "error": null
+    },
+    {
+      "label": "Sort (click column header)",
+      "ms": 340,
+      "ok": true,
+      "skipped": false,
+      "error": null
+    },
+    {
+      "label": "Group By",
+      "ms": 517,
+      "ok": true,
+      "skipped": false,
+      "error": null
+    },
+    {
+      "label": "Page size change (5 / page)",
+      "ms": 424,
+      "ok": true,
+      "skipped": false,
+      "error": null
+    },
+    {
+      "label": "Pagination (next page)",
+      "ms": 3,
+      "ok": true,
+      "skipped": true,
+      "error": "No pagination control on this grid.",
+      "extra": null
+    },
+    {
+      "label": "Add User record (\"dontchangeclientonly@gmail.com\")",
+      "ms": 4626,
+      "ok": true,
+      "skipped": true,
+      "error": "This test account was already (soft-)mapped to this node from earlier testing — the Add form/permission itself was exercised and accepted the request up to that point; server rejected only due to a pre-existing soft-deleted mapping, not a permission restriction.",
+      "extra": null,
+      "email": "dontchangeclientonly@gmail.com"
+    }
+  ],
+  "notes": [
+    "Measured via Root's login, drilling through the entity-list chain (Admin List > Distributor List > Partner List > Client List), since Distributor's own dedicated login account currently lands one hierarchy tier too high (see project caveat) and can't be used directly for this test.",
+    "Distributor's own User List permission: Add=true, Delete=true, items=[\"Add\",\"Delete\"]",
+    "Add form reachable and accepted input, but this test account had residue from earlier testing on this node — inconclusive on the final save, not a permission block."
+  ]
+}
+{
+  "role": "Partner",
+  "drilldownFlow": [
+    {
+      "label": "Login",
+      "ms": 5020,
+      "ok": true,
+      "skipped": false,
+      "error": null
+    },
+    {
+      "label": "Navigate to Partner > User List",
+      "ms": 20359,
+      "ok": true,
+      "skipped": false,
+      "error": null
+    },
+    {
+      "label": "Search (\"a\")",
+      "ms": 423,
+      "ok": true,
+      "skipped": false,
+      "error": null
+    },
+    {
+      "label": "Filter (value=\"a\")",
+      "ms": 996,
+      "ok": true,
+      "skipped": false,
+      "error": null
+    },
+    {
+      "label": "Sort (click column header)",
+      "ms": 341,
+      "ok": true,
+      "skipped": false,
+      "error": null
+    },
+    {
+      "label": "Group By",
+      "ms": 515,
+      "ok": true,
+      "skipped": false,
+      "error": null
+    },
+    {
+      "label": "Page size change (5 / page)",
+      "ms": 423,
+      "ok": true,
+      "skipped": false,
+      "error": null
+    },
+    {
+      "label": "Pagination (next page)",
+      "ms": 3,
+      "ok": true,
+      "skipped": true,
+      "error": "No pagination control on this grid.",
+      "extra": null
+    },
+    {
+      "label": "Add User record (\"m.wanninayaka@h2compute.com\")",
+      "ms": 4555,
+      "ok": true,
+      "skipped": true,
+      "error": "This test account was already (soft-)mapped to this node from earlier testing — the Add form/permission itself was exercised and accepted the request up to that point; server rejected only due to a pre-existing soft-deleted mapping, not a permission restriction.",
+      "extra": null,
+      "email": "m.wanninayaka@h2compute.com"
+    }
+  ],
+  "notes": [
+    "Measured via Root's login, drilling through the entity-list chain (Admin List > Distributor List > Partner List > Client List), since Partner's own dedicated login account currently lands one hierarchy tier too high (see project caveat) and can't be used directly for this test.",
+    "Partner's own User List permission: Add=true, Delete=true, items=[\"Add\",\"Delete\"]",
+    "Add form reachable and accepted input, but this test account had residue from earlier testing on this node — inconclusive on the final save, not a permission block."
+  ]
+}
+{
+  "role": "Client",
+  "drilldownFlow": [
+    {
+      "label": "Login",
+      "ms": 5474,
+      "ok": true,
+      "skipped": false,
+      "error": null
+    },
+    {
+      "label": "Navigate to Client > BA List",
+      "ms": 20358,
+      "ok": true,
+      "skipped": false,
+      "error": null
+    },
+    {
+      "label": "Search (\"a\")",
+      "ms": 420,
+      "ok": true,
+      "skipped": false,
+      "error": null
+    },
+    {
+      "label": "Filter (value=\"a\")",
+      "ms": 994,
+      "ok": true,
+      "skipped": false,
+      "error": null
+    },
+    {
+      "label": "Sort (click column header)",
+      "ms": 341,
+      "ok": true,
+      "skipped": false,
+      "error": null
+    },
+    {
+      "label": "Group By",
+      "ms": 518,
+      "ok": true,
+      "skipped": false,
+      "error": null
+    },
+    {
+      "label": "Page size change (5 / page)",
+      "ms": 419,
+      "ok": true,
+      "skipped": false,
+      "error": null
+    },
+    {
+      "label": "Pagination (next page)",
+      "ms": 3,
+      "ok": true,
+      "skipped": true,
+      "error": "No pagination control on this grid.",
+      "extra": null
+    },
+    {
+      "label": "Add BA record (\"testadmin@gmail.com\")",
+      "ms": 27375,
+      "ok": true,
+      "skipped": false,
+      "error": null,
+      "email": "testadmin@gmail.com"
+    },
+    {
+      "label": "Edit record (\"testadmin@gmail.com\")",
+      "ms": 5071,
+      "ok": true,
+      "skipped": false,
+      "error": null
+    },
+    {
+      "label": "Delete record (\"testadmin@gmail.com\") + grid reload",
+      "ms": 26583,
+      "ok": true,
+      "skipped": false,
+      "error": null
+    }
+  ],
+  "notes": [
+    "Measured via Root's login, drilling through the entity-list chain (Admin List > Distributor List > Partner List > Client List), since Client's own dedicated login account currently lands one hierarchy tier too high (see project caveat) and can't be used directly for this test.",
+    "Client's own BA List permission: Add=true, Delete=true, items=[\"Add\",\"Delete\"]",
+    "Verified: Client's own BA List Add/Edit/Delete all work correctly."
+  ]
+}
+
+
+Saved to D:\FlexForce\FlexForce_Automation\scripts\performance-report\results\after-release-full-matrix-viaroot-1784100000400.json

@@ -1,0 +1,229 @@
+
+########## FULL MATRIX: Distributor ##########
+FATAL for Distributor locator.click: Timeout 8000ms exceeded.
+Call log:
+[2m  - waiting for locator('#breadCrumb').getByText('Partner List', { exact: true }).first()[22m
+
+
+########## FULL MATRIX: Partner ##########
+FATAL for Partner locator.click: Timeout 8000ms exceeded.
+Call log:
+[2m  - waiting for locator('#breadCrumb').getByText('Client List', { exact: true }).first()[22m
+
+
+########## FULL MATRIX: Client ##########
+FATAL for Client locator.click: Timeout 5000ms exceeded.
+Call log:
+[2m  - waiting for locator('#dalActionPopOver')[22m
+
+{
+  "role": "Distributor",
+  "landingFlow": [
+    {
+      "label": "Login",
+      "ms": 4891,
+      "ok": true,
+      "skipped": false,
+      "error": null
+    },
+    {
+      "label": "Page Load (landing list)",
+      "ms": 2411,
+      "ok": true,
+      "skipped": false,
+      "error": null
+    },
+    {
+      "label": "Breadcrumb tab navigation -> Dashboard1.2 -> License Management",
+      "ms": 8007,
+      "ok": false,
+      "skipped": false,
+      "error": "locator.click: Timeout 8000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#breadCrumb').getByText('Dashboard1.2', { exact: true }).first()\u001b[22m\n",
+      "extra": null
+    },
+    {
+      "label": "Browser back navigation",
+      "ms": 8006,
+      "ok": false,
+      "skipped": false,
+      "error": "locator.click: Timeout 8000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#breadCrumb').getByText('Dashboard1.2', { exact: true }).first()\u001b[22m\n",
+      "extra": null
+    },
+    {
+      "label": "Search (\"a\")",
+      "ms": 421,
+      "ok": true,
+      "skipped": false,
+      "error": null
+    },
+    {
+      "label": "Filter (value=\"a\")",
+      "ms": 1002,
+      "ok": true,
+      "skipped": false,
+      "error": null
+    },
+    {
+      "label": "Sort (click column header)",
+      "ms": 339,
+      "ok": true,
+      "skipped": false,
+      "error": null
+    },
+    {
+      "label": "Group By",
+      "ms": 531,
+      "ok": true,
+      "skipped": false,
+      "error": null
+    },
+    {
+      "label": "Page size change (5 / page)",
+      "ms": 421,
+      "ok": true,
+      "skipped": false,
+      "error": null
+    },
+    {
+      "label": "Pagination (next page)",
+      "ms": 2,
+      "ok": true,
+      "skipped": true,
+      "error": "No pagination control on this grid.",
+      "extra": null
+    },
+    {
+      "label": "Add/Edit/Delete on landing list",
+      "ms": 0,
+      "ok": false,
+      "skipped": true,
+      "error": "Skipped — this form is affected by the known lic-type 404 defect (see Key Findings); Add/Edit/Delete for this role is verified instead via its own User List / drill-down below."
+    }
+  ],
+  "drilldownFlow": [],
+  "notes": [
+    "Landing grid: LIC_Admin_List_Grid_1-search",
+    "Landing-list permission: Add=true, Delete=true, items=[\"Add\",\"Delete\"]",
+    "Fatal error: locator.click: Timeout 8000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#breadCrumb').getByText('Partner List', { exact: true }).first()\u001b[22m\n"
+  ]
+}
+{
+  "role": "Partner",
+  "landingFlow": [
+    {
+      "label": "Login",
+      "ms": 5177,
+      "ok": true,
+      "skipped": false,
+      "error": null
+    },
+    {
+      "label": "Page Load (landing list)",
+      "ms": 2363,
+      "ok": true,
+      "skipped": false,
+      "error": null
+    },
+    {
+      "label": "Breadcrumb tab navigation -> Dashboard1.2 -> License Management",
+      "ms": 8005,
+      "ok": false,
+      "skipped": false,
+      "error": "locator.click: Timeout 8000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#breadCrumb').getByText('Dashboard1.2', { exact: true }).first()\u001b[22m\n",
+      "extra": null
+    },
+    {
+      "label": "Browser back navigation",
+      "ms": 8004,
+      "ok": false,
+      "skipped": false,
+      "error": "locator.click: Timeout 8000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#breadCrumb').getByText('Dashboard1.2', { exact: true }).first()\u001b[22m\n",
+      "extra": null
+    },
+    {
+      "label": "Search (\"a\")",
+      "ms": 423,
+      "ok": true,
+      "skipped": false,
+      "error": null
+    },
+    {
+      "label": "Filter (value=\"a\")",
+      "ms": 1026,
+      "ok": true,
+      "skipped": false,
+      "error": null
+    },
+    {
+      "label": "Sort (click column header)",
+      "ms": 340,
+      "ok": true,
+      "skipped": false,
+      "error": null
+    },
+    {
+      "label": "Group By",
+      "ms": 520,
+      "ok": true,
+      "skipped": false,
+      "error": null
+    },
+    {
+      "label": "Page size change (5 / page)",
+      "ms": 411,
+      "ok": true,
+      "skipped": false,
+      "error": null
+    },
+    {
+      "label": "Pagination (next page)",
+      "ms": 3,
+      "ok": true,
+      "skipped": true,
+      "error": "No pagination control on this grid.",
+      "extra": null
+    },
+    {
+      "label": "Add/Edit/Delete on landing list",
+      "ms": 0,
+      "ok": false,
+      "skipped": true,
+      "error": "Skipped — this form is affected by the known lic-type 404 defect (see Key Findings); Add/Edit/Delete for this role is verified instead via its own User List / drill-down below."
+    }
+  ],
+  "drilldownFlow": [],
+  "notes": [
+    "Landing grid: LIC_Distributor_List_Grid_1-search",
+    "Landing-list permission: Add=true, Delete=true, items=[\"Add\",\"Delete\"]",
+    "Fatal error: locator.click: Timeout 8000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#breadCrumb').getByText('Client List', { exact: true }).first()\u001b[22m\n"
+  ]
+}
+{
+  "role": "Client",
+  "landingFlow": [
+    {
+      "label": "Login",
+      "ms": 30567,
+      "ok": false,
+      "skipped": false,
+      "error": "locator.fill: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('textbox', { name: 'User Name' })\u001b[22m\n",
+      "extra": null
+    },
+    {
+      "label": "Page Load (landing list)",
+      "ms": 16687,
+      "ok": false,
+      "skipped": false,
+      "error": "locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('input[id$=\\'-search\\']').first() to be visible\u001b[22m\n\u001b[2m    18 × waiting for\" https://hrm2-uidemo2-it.h2software.nl/License_Management?mmsId=180&dtsId=452\" navigation to finish...\u001b[22m\n\u001b[2m       - navigated to \"https:",
+      "extra": null
+    }
+  ],
+  "drilldownFlow": [],
+  "notes": [
+    "Landing grid: null",
+    "Fatal error: locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#dalActionPopOver')\u001b[22m\n"
+  ]
+}
+
+
+Saved to D:\FlexForce\FlexForce_Automation\scripts\performance-report\results\verify-env-fix-1784200000000.json

@@ -1,0 +1,28 @@
+import { chromium } from 'playwright';
+import fs from 'fs';
+import path from 'path';
+import { fileURLToPath } from 'url';
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const creds = JSON.parse(fs.readFileSync(path.join(__dirname, '.credentials.local.json'), 'utf-8'));
+const user = creds.users.find(u => u.role === 'Partner');
+(async () => {
+  const browser = await chromium.launch({ headless: true });
+  const context = await browser.newContext({ viewport: { width: 1920, height: 1080 } });
+  const page = await context.newPage();
+  page.on('response', (r) => { if (r.url().includes('lic-type')) console.log(r.status(), r.url()); });
+  await page.goto(`${creds.baseUrl}/sign-in`, { waitUntil: 'domcontentloaded' });
+  await page.getByRole('textbox', { name: 'User Name' }).fill(user.username);
+  await page.locator('input[type="password"]').fill(user.password);
+  await page.getByRole('button', { name: 'Sign In' }).click();
+  await page.locator('#header-action-user > div > div > svg').waitFor({ state: 'visible', timeout: 20000 });
+  await page.goto(`${creds.baseUrl}/License_Management?mmsId=180&dtsId=452`, { waitUntil: 'domcontentloaded' });
+  await page.locator("input[id$='-search']").first().waitFor({ state: 'visible', timeout: 15000 });
+  await page.waitForTimeout(500);
+  await page.locator('#dalActionPopOver').click();
+  await page.waitForTimeout(400);
+  await page.getByRole('menuitem', { name: 'Add' }).click();
+  await page.waitForTimeout(2500);
+  const nameInput = page.locator("input[placeholder$='Name']").first();
+  console.log('disabled:', await nameInput.isDisabled().catch(() => 'ERR'));
+  await browser.close();
+})();

@@ -1,0 +1,182 @@
+{
+  "runLabel": "before-release-ba",
+  "runTimestamp": "1752537600100",
+  "baseUrl": "https://hrm2-uidemo2-it.h2software.nl",
+  "module": "BA List",
+  "results": [
+    {
+      "role": "Root",
+      "username": "m.wanninayaka@h2compute.com",
+      "module": "BA List",
+      "permission": {
+        "hasAdd": true,
+        "hasDelete": true,
+        "items": [
+          "Add",
+          "Delete"
+        ]
+      },
+      "flow": [
+        {
+          "label": "Login",
+          "ms": 4996,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Navigate to BA List (drill-down: Admin > Distributor > Partner > Client > BA)",
+          "ms": 20369,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Search (\"a\")",
+          "ms": 421,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Filter (value=\"a\")",
+          "ms": 1015,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Sort (click column header)",
+          "ms": 339,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Page size change (25 / page)",
+          "ms": 420,
+          "ok": true,
+          "error": null
+        }
+      ],
+      "pagewise": [
+        {
+          "label": "Page Load - BA List (direct URL, cold)",
+          "ms": 2712,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Search (\"a\")",
+          "ms": 418,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Filter (value=\"a\")",
+          "ms": 998,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Sort (click column header)",
+          "ms": 340,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Page size change (25 / page)",
+          "ms": 419,
+          "ok": true,
+          "error": null
+        }
+      ],
+      "notes": [
+        "BA List permissions: Add=true, Delete=true, items=[\"Add\",\"Delete\"]",
+        "Add BA failed — skipped delete/grid-reload measurement.",
+        "Add BA / Delete BA + grid-reload for this role is measured separately in the \"Add-Delete by Level\" sheet (using a real pre-existing test account, per the corrected methodology) — see BA row there for the authoritative Add/Delete numbers."
+      ]
+    },
+    {
+      "role": "Distributor",
+      "username": "T.Thotamune@intregation.com",
+      "module": "BA List",
+      "permission": {
+        "hasAdd": false,
+        "hasDelete": false,
+        "items": [
+          "No actions available"
+        ]
+      },
+      "flow": [
+        {
+          "label": "Login",
+          "ms": 5819,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Navigate to BA List (drill-down: Admin > Distributor > Partner > Client > BA)",
+          "ms": 12007,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Search (\"a\")",
+          "ms": 437,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Filter (value=\"a\")",
+          "ms": 1023,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Sort (click column header)",
+          "ms": 338,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Page size change (25 / page)",
+          "ms": 422,
+          "ok": true,
+          "error": null
+        }
+      ],
+      "pagewise": [
+        {
+          "label": "Page Load - BA List (direct URL, cold)",
+          "ms": 2144,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Search (\"a\")",
+          "ms": 424,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Filter (value=\"a\")",
+          "ms": 977,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Sort (click column header)",
+          "ms": 666,
+          "ok": true,
+          "error": null
+        },
+        {
+          "label": "Page size change (25 / page)",
+          "ms": 422,
+          "ok": true,
+          "error": null
+        }
+      ],
+      "notes": [
+        "BA List permissions: Add=false, Delete=false, items=[\"No actions available\"]",
+        "Add/Delete not attempted for this role (read-only coverage only)."
+      ]
+    }
+  ]
+}
